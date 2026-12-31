@@ -6,6 +6,26 @@
 
 > **Scope note:** This is a learning roadmap, not a promise of employment or a list of confirmed vacancies. Role names, hiring locations, eligibility, and required skills vary by team and change frequently. The company section describes recurring role families; check the linked career sites for current openings and exact requirements. This is not financial, investment, or legal advice.
 
+## Start here
+
+1. **Understand the field:** read [What is quantitative finance?](#what-is-quantitative-finance).
+2. **Choose a direction:** compare the [role guide](#roles-responsibilities-and-skills) and [career tracks](#choose-a-primary-track).
+3. **Make a plan:** follow the [12-month roadmap](#a-practical-12-month-roadmap-for-2027), adjusting it to your current skills and available time.
+4. **Build evidence:** pick one [portfolio project](#projects-in-this-repository) and use the repository's [syllabus, drills, and logs](#repository-guide).
+
+### On this page
+
+- [Quant finance in brief](#what-is-quantitative-finance)
+- [Roles and skills](#roles-responsibilities-and-skills)
+- [Choose a career track](#choose-a-primary-track)
+- [Companies and role families](#companies-and-recurring-role-families)
+- [12-month roadmap](#a-practical-12-month-roadmap-for-2027)
+- [Skills checklist](#skills-checklist-what-to-master-and-how-to-prove-it)
+- [Weekly routine](#sustainable-weekly-routine)
+- [Projects](#projects-in-this-repository)
+- [Repository map](#repository-guide)
+- [Community and sources](#progress-and-community)
+
 ## What is quantitative finance?
 
 Quantitative finance applies mathematics, statistics, computing, and economic reasoning to financial problems. Depending on the team, that can mean estimating asset prices and risk, researching signals, making trading decisions, executing orders, or building the data and software systems that support those activities.
@@ -52,6 +72,8 @@ After an initial fundamentals period, choose **one primary track** and at most o
 
 These are examples of organizations with trading, quantitative, engineering, banking, or financial-technology teams. The role labels below are **role families to search for**, not confirmation of current openings at every office. A company can use a different title for similar work. Follow each link, filter by location and level, and read the actual job description before applying.
 
+### Trading firms and market makers
+
 | Company | Example roles → skill emphasis |
 |---|---|
 | [Jane Street](https://www.janestreet.com/join-jane-street/) | **Quantitative Trader** → probability, expected value, fast reasoning, communication, markets; **Software Engineer** → programming, algorithms, systems, code quality; **Quantitative Researcher** → statistics, programming, research reasoning. Team and office requirements differ. |
@@ -64,12 +86,22 @@ These are examples of organizations with trading, quantitative, engineering, ban
 | [DRW](https://drw.com/work-at-drw/listings/) | **Trader / Quantitative Researcher** → market reasoning, probability, data analysis; **Software Engineer** → C++/Python, DSA, trading systems; requirements depend on asset class and team. |
 | [Jump Trading](https://www.jumptrading.com/careers/) | **Trader / Researcher** → quantitative analysis, probability, strategy testing; **Software / low-latency engineer** → C++, Linux, networking, performance; hardware-focused roles may require FPGA expertise. |
 | [XTX Markets](https://www.xtxmarkets.com/careers/) | **Quantitative Researcher / Trader** → statistics, programming, market knowledge; **Software Engineer** → production systems, data and performance engineering. Check current role descriptions for specialization. |
-| [Goldman Sachs](https://www.goldmansachs.com/careers/) | **Strats / Quantitative Strategist** → derivatives, mathematics, numerical methods, C++/Python; **Quantitative Engineering / Software Engineering** → programming, systems, data; **Model Risk / Quant Risk** → statistics, model assessment, documentation. Search by division, level, and location. |
-| [JPMorganChase](https://careers.jpmorgan.com/) | **Quantitative Research / Strats** → probability, derivatives, numerical methods; **Quantitative Developer / Markets Technology** → software engineering, C++/Java/Python, systems; **Model Risk / Risk Analytics** → statistical validation, coding, communication. |
+
+### India-focused trading firms
+
+| Company | Example roles → skill emphasis |
+|---|---|
 | [Graviton Research Capital](https://www.gravitontrading.com/) | **Quantitative Research / Trading** → statistics, programming, market reasoning; **Trading Systems / Software Engineering** → C++/Python, Linux, DSA, performance. Confirm role names and locations on the firm’s current hiring pages. |
 | [AlphaGrep](https://www.alphagrep.com/) | **Quantitative Research / Trading** → data analysis, statistics, programming, strategy evaluation; **Technology / Software Engineering** → programming, systems, production quality. Check current hiring details. |
 | [Quadeye](https://www.quadeye.com/) | **Quantitative Research / Trading** → probability, statistics, coding, market reasoning; **Software / Infrastructure Engineering** → C++/Python, systems and data engineering. Check current hiring details. |
 | [NK Securities Research](https://www.nksecurities.com/) | **Quantitative Research / Trading** → mathematical reasoning, data analysis, programming; **Technology roles** → software and trading-system skills from the specific listing. Verify the current role and office. |
+
+### Banks and financial-technology companies
+
+| Company | Example roles → skill emphasis |
+|---|---|
+| [Goldman Sachs](https://www.goldmansachs.com/careers/) | **Strats / Quantitative Strategist** → derivatives, mathematics, numerical methods, C++/Python; **Quantitative Engineering / Software Engineering** → programming, systems, data; **Model Risk / Quant Risk** → statistics, model assessment, documentation. Search by division, level, and location. |
+| [JPMorganChase](https://careers.jpmorgan.com/) | **Quantitative Research / Strats** → probability, derivatives, numerical methods; **Quantitative Developer / Markets Technology** → software engineering, C++/Java/Python, systems; **Model Risk / Risk Analytics** → statistical validation, coding, communication. |
 | [Stripe](https://stripe.com/jobs) | **Backend / Payments Engineer** → APIs, SQL, distributed systems, ledgers, idempotency, reliability; **Data / ML roles** → statistics, Python, data engineering, evaluation. Most roles are engineering or data roles rather than trading quant positions. |
 | [Revolut](https://www.revolut.com/careers/) | **Backend / Payments / Platform Engineer** → production software, APIs, databases, distributed systems; **Data Scientist / Analyst** → statistics, SQL, Python, product or risk analytics. Verify the job’s domain and office. |
 
@@ -101,7 +133,7 @@ This sequence assumes a learner who wants a structured start; it is **not** a gu
 
 ### Months 3–4: strengthen the track fundamentals
 
-- **All tracks:** deepen probability/statistics, linear algebra, DSA, Git, testing, and written/ verbal technical explanations.
+- **All tracks:** deepen probability/statistics, linear algebra, DSA, Git, testing, and written/verbal technical explanations.
 - **Quant development:** Linux processes/threads, memory layout, caches, profiling, concurrency, networking, and C++ performance measurement. Learn synchronization correctness before optimizing.
 - **Research / ML:** NumPy, pandas or Polars, SQL, exploratory data analysis, regression, time-series basics, baselines, train/test design, and leakage-aware validation.
 - **Trading:** expected value, conditional decisions, options basics where relevant, order-book mechanics, inventory, and risk controls; practice explaining a decision and its downside.
@@ -150,7 +182,7 @@ Keep scope small enough to finish. Publish the code, tests, instructions, and li
 
 ## Sustainable weekly routine
 
-The original plan uses a three-hour daily floor. Treat it as an example, not a requirement; consistency and focused practice matter more than an unsustainable schedule.
+This guide suggests roughly two to three focused hours on a study day. Treat that as an example, not a requirement; consistency and focused practice matter more than an unsustainable schedule.
 
 | Work block | Example | Weekly output |
 |---|---|---|
