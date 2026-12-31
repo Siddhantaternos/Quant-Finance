@@ -1,0 +1,12 @@
+build/
+*.o
+*.out
+a.out
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+.idea/
+.vscode/
+*.parquet
+data/raw/
