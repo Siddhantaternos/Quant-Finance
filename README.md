@@ -80,7 +80,8 @@ The sequence shows prerequisites, not a requirement to master every subject here
 
 | Order | Study area | Detailed syllabus | Applies most deeply to |
 |---:|---|---|---|
-| 0 | Logic and coding prerequisites | [Beginner DSA foundations](drills/dsa/FOUNDATIONS.md) | Anyone new to coding or problem-solving |
+| 0 | Logical and technical thinking | [Dedicated reasoning syllabus](syllabus/00-logical-and-technical-thinking.md) | Everyone building coding/problem-solving ability |
+| 0A | Beginner logic and coding prerequisites | [Beginner DSA foundations](drills/dsa/FOUNDATIONS.md) | Anyone new to coding |
 | 1 | Mathematics | [Quantitative mathematics](syllabus/03-quant-math.md) | All quant roles; depth depends on track |
 | 2 | Python fundamentals and data | [Python for quantitative research](syllabus/04-python-quant.md) | Research/ML; useful for analysis across roles |
 | 3 | Algorithms | [Data structures and algorithms](syllabus/02-dsa-zero-ai.md) | Software/quant developer interviews; core concepts broadly useful |
