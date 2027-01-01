@@ -4,13 +4,28 @@ DSA supports technical interviews and reliable engineering. Learn to choose a da
 
 > **If LeetCode feels too advanced:** pause here and complete the [DSA Foundations beginner path](../drills/dsa/FOUNDATIONS.md) first. It starts with decomposition, tracing, conditions, loops, and tiny original exercises before interview-style problems.
 
-## Foundations
+## What is mandatory?
+
+- **All learners:** logical decomposition, tracing, edge-case thinking, and basic complexity intuition.
+- **Quant developer / backend / software engineering interviews:** DSA is a core requirement. Master the standard structures, algorithms, correctness arguments, and complexity analysis.
+- **Research / ML:** core arrays, strings, maps, sorting/searching, and complexity are important for programming and interviews; depth beyond that depends on role.
+- **Quant trading:** reasoning and probability may matter more than a broad coding-pattern catalog; coding expectations differ by firm.
+
+Do not treat every advanced structure below as mandatory. Core interview patterns come first; specialized structures are optional until a role or project requires them.
+
+## Prerequisites
+
+Before interview-style questions, be able to write variables, conditions, loops, functions, and simple list/string operations. If not, begin with [DSA Foundations](../drills/dsa/FOUNDATIONS.md). Then proceed through this syllabus in order.
+
+## Core concepts to master
 
 - Big-O, Big-Theta, and Big-Omega; worst, average, and amortized analysis.
 - Correctness: invariants, induction, preconditions/postconditions, and termination.
 - Recursion, iteration, and call-stack behavior.
 - Space complexity, memory constraints, and input-size estimation.
 - Testing: empty, singleton, duplicate, sorted, reverse-sorted, extreme, and malformed input.
+
+**Must master for coding interviews:** translate constraints into feasible complexity; explain correctness; test edge cases; implement basic loops, functions, arrays, strings, and hash maps without copying.
 
 ## Pattern syllabus
 
@@ -52,9 +67,9 @@ Use the full [`DSA reasoning workbook`](../drills/dsa/WORKBOOK.md) for a repeata
 
 Using an editorial after a serious attempt is a learning tool. Close it before re-implementing; do not count a copied solution as independent mastery.
 
-## Practice targets
+## Core pattern order
 
-A useful first pass is 80-120 carefully reviewed problems across the patterns, adjusted for prior experience. Quality matters more than the total.
+A useful first pass is careful practice in the following order. Move on when you can explain when the pattern applies and when it does not. Problem counts are suggestions, not mastery criteria.
 
 | Pattern | Suggested first-pass range |
 |---|---:|
@@ -67,7 +82,11 @@ A useful first pass is 80-120 carefully reviewed problems across the patterns, a
 | Greedy / backtracking | 6-10 combined |
 | Dynamic programming | 10-15 |
 
-Do not move on just because you reached a number. For each pattern, be able to identify it in a new problem and explain why it applies.
+### Advanced patterns (after core)
+
+Tries, Fenwick/segment trees, advanced shortest paths, strongly connected components, network flow, advanced dynamic programming, and specialized range-query structures are **role/project-specific**. Learn them after the basic graph/tree/DP patterns and only when a target role or project calls for them.
+
+Do not move on just because you reached a number. For each core pattern, be able to identify it in a new problem and explain why it applies.
 
 ## Videos and practice resources
 

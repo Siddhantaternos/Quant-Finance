@@ -2,6 +2,20 @@
 
 The purpose of this syllabus is market literacy: understand what the traded instrument represents, how orders interact, what execution costs, and how risk can accumulate. This is education, not investment advice or a recommendation to trade.
 
+## What is mandatory?
+
+- **Everyone working on a financial product:** understand the instrument, units, data meanings, and risk assumptions used by your team.
+- **Quant traders / execution / market-making:** order types, book mechanics, spread, liquidity, fill behavior, execution costs, inventory, and risk limits are core.
+- **Quant research / systematic strategies:** market data quality, trading costs, chronological testing, benchmark choice, and backtest biases are core.
+- **Bank strats:** learn the products and conventions on the target desk; derivatives and pricing mathematics may be core for that role.
+- **Quant software / systems:** know the order/data lifecycle and failure modes for your system; trading strategy theory is not universally required.
+
+Options volatility surfaces, venue-specific binary protocols, and advanced execution algorithms are specialization topics, not a universal beginner checklist.
+
+## Prerequisites and order
+
+Basic arithmetic, probability, and expected value are helpful. Learn instruments and contract units first; then orders/order books; then execution costs and liquidity; then risk and strategy evaluation. Study options pricing more deeply only for derivatives-focused roles.
+
 ## 1. Instruments and market conventions
 
 - Equities, indices, ETFs, futures, forwards, options, and FX: what each contract represents.
@@ -77,3 +91,4 @@ Do not deploy live strategies or trade other people's capital based on this curr
 - Can identify major execution costs and state the assumptions in a simple simulator.
 - Can describe at least three ways a backtest can mislead and test for them.
 - Can explain an instrument's payoff, exposure, and principal risks at the level relevant to the target role.
+- For market-facing roles, can distinguish a signal from an executable strategy and explain how costs/risk can change the result.

@@ -49,22 +49,25 @@ This repository is a **structured roadmap**, not a random collection of links. I
 
 ```mermaid
 flowchart LR
-    A[Foundations<br/>Math + Programming] --> B[Core Tools<br/>DSA + Data + Systems]
-    B --> C[Markets<br/>Instruments + Microstructure]
-    C --> D[Choose a Track<br/>Research / Trading / Engineering]
-    D --> E[Build & Test<br/>Projects + Interview Practice]
-    E --> F[Apply & Improve<br/>Evidence-Led Job Search]
+    A[Prerequisites<br/>Logic + Algebra + Basic Coding] --> B[Shared Foundations<br/>Probability + Programming]
+    B --> C[Core Skills<br/>Statistics + DSA]
+    C --> D[Market and Data Basics]
+    D --> E[Choose a Track<br/>Research / Trading / Systems / Backend]
+    E --> F[Build & Test<br/>Focused Project]
+    F --> G[Apply & Improve<br/>Evidence-Led Practice]
 ```
 
 ### Study Sequence
 
 | Phase | Focus | Syllabi | Primary Outcome |
 |:------|:------|:--------|:----------------|
-| **Phase 1** | Foundations | Mathematics → Python fundamentals | Can derive core probability/statistics and write small, tested programs |
-| **Phase 2** | Core Tools | DSA → C++ (systems track) → Systems / Backend | Can analyze algorithms and understand the machine and data beneath software |
-| **Phase 3** | Markets | Market Microstructure → Trading Study | Can explain order books, execution costs, and risk |
-| **Phase 4** | Specialisation | Choose a track from CAREERS.md | Deep expertise in one role family |
-| **Phase 5** | Evidence | Projects + logs + outreach | Portfolio of tested, documented work |
+| **Stage 0** | Logic and prerequisites | [DSA Foundations](drills/dsa/FOUNDATIONS.md) → algebra and basic coding | Can trace examples and write simple steps, loops, and functions |
+| **Stage 1** | Shared foundation (in parallel) | Probability/linear algebra → Python basics → core DSA | Can reason about uncertainty and write/debug small programs |
+| **Stage 2** | Common domain basics | Market instruments, data quality, testing, Git | Understands the data and financial context relevant to the target |
+| **Stage 3** | Choose a specialization | Research / trading / C++ systems / backend | Masters the required tools for one role family; other branches are optional |
+| **Stage 4** | Evidence and applications | One focused project → interview practice → applications | Can demonstrate, test, and explain relevant work |
+
+The sequence shows prerequisites, not a requirement to master every subject here. Use the [syllabus map](syllabus/README.md) to see what is shared, role-specific, and advanced.
 
 ## Start here
 
@@ -75,15 +78,16 @@ flowchart LR
 
 ### Curriculum at a glance
 
-| Study area | Detailed syllabus | Main outcome |
-|---|---|---|
-| Mathematics | [Quantitative mathematics](syllabus/03-quant-math.md) | Reason about uncertainty, data, models, and numerical methods. |
-| Python | [Python for data and quantitative research](syllabus/04-python-quant.md) | Build reproducible analysis and research workflows. |
-| Algorithms | [Data structures, algorithms, and interview patterns](syllabus/02-dsa-zero-ai.md) | Select and implement appropriate algorithms; explain correctness and complexity. |
-| Modern C++ | [C++ and performance engineering](syllabus/01-cpp-low-latency.md) | Write safe, testable C++; understand what makes code fast or slow. |
-| Machines and operating systems | [Computer systems and hardware](syllabus/07-computer-systems.md) | Understand the machine beneath the code, from CPU caches to networks. |
-| Databases and backend | [Storage, SQL, networking, and services](syllabus/05-backend-storage.md) | Store and move financial data reliably; understand transactions and service design. |
-| Markets and trading | [Instruments, market structure, and risk](syllabus/06-market-microstructure.md) | Explain how orders, execution costs, and risk affect a trading idea. |
+| Order | Study area | Detailed syllabus | Applies most deeply to |
+|---:|---|---|---|
+| 0 | Logic and coding prerequisites | [Beginner DSA foundations](drills/dsa/FOUNDATIONS.md) | Anyone new to coding or problem-solving |
+| 1 | Mathematics | [Quantitative mathematics](syllabus/03-quant-math.md) | All quant roles; depth depends on track |
+| 2 | Python fundamentals and data | [Python for quantitative research](syllabus/04-python-quant.md) | Research/ML; useful for analysis across roles |
+| 3 | Algorithms | [Data structures and algorithms](syllabus/02-dsa-zero-ai.md) | Software/quant developer interviews; core concepts broadly useful |
+| 4 | Markets and trading | [Instruments, market structure, and risk](syllabus/06-market-microstructure.md) | Trading, research, strats, and market-facing engineering |
+| 5 | Modern C++ | [C++ and performance engineering](syllabus/01-cpp-low-latency.md) | Quant development and performance systems |
+| 6 | Databases and backend | [Storage, SQL, networking, and services](syllabus/05-backend-storage.md) | Backend, infrastructure, and research data workflows |
+| 7 | Machines and operating systems | [Computer systems and hardware](syllabus/07-computer-systems.md) | Systems and low-latency engineering |
 
 For the recommended sequence and track-specific study subsets, open the [syllabus directory](syllabus/README.md).
 

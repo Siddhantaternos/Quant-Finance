@@ -2,28 +2,51 @@
 
 Mathematics is common to quantitative roles, but depth differs. Researchers and bank strats usually need more statistical and mathematical depth; traders need fluent probability and decisions under uncertainty; engineers need enough numerical and statistical literacy to implement, test, and measure correctly.
 
+## What is mandatory?
+
+No single advanced mathematics list is mandatory for every job called "quant." These are the minimum foundations by path:
+
+- **Everyone in a quantitative role:** arithmetic/algebra, functions, quantitative reasoning, probability, expected value, and statistical uncertainty.
+- **Quant research / quant ML:** probability, statistics, linear algebra, regression, experimental design, and time-aware validation are core. Optimization/time series depend on the research role.
+- **Quant trading:** probability, conditional reasoning, expectation, variance, and decision-making under uncertainty are core. Advanced calculus is not a universal trader prerequisite.
+- **Bank quant / strats:** calculus, linear algebra, probability/statistics, numerical methods, and product mathematics are core; depth depends on desk.
+- **Quant software / systems:** numerical and statistical literacy, units, distributions, and measurement are important; advanced stochastic calculus is usually not a software prerequisite.
+
+Master the core for the target role. Treat the advanced units below as specialization, not a checklist everyone must finish.
+
 ## Prerequisites
 
 Before advanced topics, be comfortable with:
 - Fractions, ratios, percentages, exponents, logarithms, and scientific notation.
 - Functions, graphs, equations, inequalities, and summation notation.
-- Basic trigonometry and complex numbers when needed.
+- Basic trigonometry; complex numbers when a topic requires them.
 - Algebraic manipulation without relying on a calculator for every step.
 
 **Practice:** estimate values, rearrange equations, check units, and explain each step. Record recurring errors in [`../logs/math-error-log.md`](../logs/math-error-log.md).
 
-## Course sequence
+## Course sequence and dependencies
+
+Start with probability and linear algebra alongside calculus as needed. Statistics builds on probability; optimization and numerical methods use calculus/linear algebra; time series uses statistics; stochastic calculus is advanced.
 
 | Unit | Topics to master | Practice and completion evidence | Priority |
 |---|---|---|---|
-| 1. Calculus | Limits and continuity; derivatives and chain/product rules; Taylor approximation; optimization; integrals; partial derivatives; gradients and Hessians. | Differentiate and integrate by hand; solve constrained/unconstrained toy optimizations; explain a Taylor approximation and its error. | All tracks; more depth for strats/research |
-| 2. Linear algebra | Vectors and subspaces; matrix operations; rank and null spaces; linear systems; orthogonality and projections; eigenvalues/eigenvectors; positive-definite matrices; least squares; SVD and PCA. | Solve linear systems; derive least squares; implement PCA on a small dataset and explain limitations. | All tracks; deep for research/ML |
-| 3. Probability | Counting; conditional probability; Bayes; independence; random variables; expectation and variance; covariance/correlation; conditional expectation; common distributions; sums and transformations; LLN and CLT; concentration basics; Markov chains. | Solve problems on paper; simulate selected results in Python only after deriving them; distinguish intuition from proof. | Essential for all tracks |
-| 4. Statistics | Sampling; estimators and bias; standard errors; confidence intervals; hypothesis tests and p-values; likelihood; regression; regularization; bootstrap; multiple testing; Bayesian basics. | Analyze synthetic data; estimate uncertainty; explain assumptions; show how repeated testing creates false discoveries. | Essential for research and risk |
-| 5. Optimization | Convexity; constraints; Lagrange multipliers; gradient methods; regularization; numerical conditioning; basic portfolio optimization. | Implement gradient descent on a known objective; inspect convergence and sensitivity to scaling. | Research/ML, portfolio and strats |
-| 6. Time series and econometrics | Stationarity; autocorrelation; trend/seasonality; AR/MA/ARIMA concepts; volatility clustering; cross-validation over time; regime changes; cointegration concepts. | Use chronological splits; compare a simple baseline to a fitted model; explain why random shuffling may leak future information. | Research / systematic trading |
-| 7. Numerical methods | Floating-point representation; rounding error; conditioning; root finding; interpolation; numerical integration; Monte Carlo; variance reduction; finite differences. | Compare numerical approximations to known answers; test convergence and numerical stability. | Strats, research, quant dev |
-| 8. Stochastic processes (advanced) | Brownian motion intuition; martingales; Ito's lemma; stochastic differential equations; risk-neutral pricing concepts. | Derive simple results with guidance; implement a toy path simulation and validate distributional properties. | Advanced derivatives / quant research |
+| 1. Probability | Counting; conditional probability; Bayes; independence; random variables; expectation and variance; covariance/correlation; conditional expectation; common distributions; sums and transformations; LLN and CLT. | Solve problems on paper; simulate selected results in Python only after deriving them; distinguish intuition from proof. | **Must master:** all quant paths, depth varies |
+| 2. Linear algebra | Vectors and subspaces; matrix operations; rank and null spaces; linear systems; orthogonality and projections; eigenvalues/eigenvectors; positive-definite matrices; least squares; SVD and PCA. | Solve linear systems; derive least squares; implement PCA on a small dataset and explain limitations. | **Must master:** research/ML and strats; core concepts for others |
+| 3. Calculus | Limits and continuity; derivatives and chain/product rules; Taylor approximation; integrals; partial derivatives; gradients and Hessians. | Differentiate/integrate by hand; explain Taylor approximation and error; solve small optimization examples. | **Must master:** strats; core concepts for research/ML; role-dependent elsewhere |
+| 4. Statistics | Sampling; estimators and bias; standard errors; confidence intervals; hypothesis tests and p-values; likelihood; regression; regularization; bootstrap; multiple testing; Bayesian basics. | Analyze synthetic data; estimate uncertainty; explain assumptions; show how repeated testing creates false discoveries. | **Must master:** research, ML, and risk; basic literacy for everyone |
+| 5. Optimization | Convexity; constraints; Lagrange multipliers; gradient methods; regularization; numerical conditioning; basic portfolio optimization. | Implement gradient descent on a known objective; inspect convergence and sensitivity to scaling. | Research/ML, portfolio and strats; advanced |
+| 6. Time series and econometrics | Stationarity; autocorrelation; trend/seasonality; AR/MA/ARIMA concepts; volatility clustering; time-aware validation; regime changes; cointegration concepts. | Use chronological splits; compare a simple baseline to a fitted model; explain why random shuffling may leak future information. | Research / systematic trading |
+| 7. Numerical methods | Floating-point representation; rounding error; conditioning; root finding; interpolation; numerical integration; Monte Carlo; variance reduction; finite differences. | Compare numerical approximations to known answers; test convergence and numerical stability. | Strats/research; important for numerical quant dev |
+| 8. Stochastic processes (advanced) | Brownian motion intuition; martingales; Ito's lemma; stochastic differential equations; risk-neutral pricing concepts. | Derive simple results with guidance; implement a toy path simulation and validate distributional properties. | **Specialization:** derivatives research / advanced strats |
+
+### Mastery gate for the shared math core
+
+Before calling the foundation complete, be able to:
+- Solve conditional probability and expectation problems, stating assumptions.
+- Explain variance, covariance, sampling uncertainty, and why correlation is not causation.
+- Use vectors and matrices to express a small linear system and interpret a least-squares fit.
+- Read a regression result critically and identify leakage or repeated-testing risk.
+- Derive or explain the calculus/numerical ideas required by your chosen role; do not claim advanced mastery from watching lectures.
 
 ## Probability interview toolkit
 

@@ -2,6 +2,19 @@
 
 This course answers "what is the computer doing while my program runs?" It is essential for quant developers and performance engineers, and useful to anyone building production data or trading systems. Learn portable concepts first; hardware details depend on the actual machine.
 
+## What is mandatory?
+
+- **Low-latency / performance / systems engineering:** Linux, process/thread basics, memory hierarchy, networking, concurrency correctness, profiling, and reproducible measurement are core.
+- **General software engineering:** understand processes, memory, debugging, and basic networking; deep NUMA, kernel bypass, and lock-free work are not universal.
+- **Research / trading / bank quant:** system details depend on the role; basic computer and numerical literacy is sufficient unless the job includes engineering.
+- **All learners:** reason from measurements on the actual machine. There is no single latency table that applies to all hardware.
+
+Do not begin with FPGA, kernel bypass, or lock-free algorithms. First master sequential code, basic operating systems, ordinary networking, and correct benchmarking.
+
+## Prerequisites and order
+
+Know basic programming and data structures; quant developers should complete the core C++ units in [the C++ syllabus](01-cpp-low-latency.md). Study computer architecture and memory before OS-level performance; learn correct threads and networking before specialized low-latency techniques.
+
 ## 1. Computer architecture
 
 - Binary and hexadecimal; integer representation; signedness; overflow; floating-point representation and rounding.
@@ -64,3 +77,4 @@ This course answers "what is the computer doing while my program runs?" It is es
 - Can use debugger/profiler/sanitizer evidence to investigate a specific issue.
 - Can construct a repeatable benchmark and report its limitations.
 - Can explain a concurrency design and its safety properties before optimizing it.
+- For performance roles, can identify and measure a bottleneck before proposing a machine-level optimization.

@@ -2,6 +2,19 @@
 
 This syllabus is most important for quant developers, trading infrastructure engineers, and FinTech backend engineers. Researchers should learn enough SQL and data modeling to work independently with research data.
 
+## What is mandatory?
+
+- **Backend / FinTech / trading infrastructure:** SQL, relational modeling, transaction correctness, API design, testing, failure handling, and observability are core.
+- **Quant research:** basic-to-intermediate SQL, joins, aggregation, data types, and reproducible data loading are strongly useful; production service design is usually not a universal prerequisite.
+- **Quant trader / model-focused strats:** learn the data interfaces and storage concepts the job uses; depth varies.
+- **All tracks:** understand data quality and protect credentials; do not use a cache or an unverified dataset as a source of truth.
+
+PostgreSQL and SQL come before optional Redis or Kafka. Distributed systems, streaming, and advanced reliability topics are specialization material unless the target role needs them.
+
+## Prerequisites and order
+
+Know basic programming, functions, and data structures. Study relational modeling and SQL first; then transactions and indexes; then APIs/networking; then distributed systems and operational concerns. The sections below follow that progression.
+
 ## SQL and relational databases
 
 Use PostgreSQL as a learning database. Learn SQL before adding cache or distributed database complexity.
@@ -79,3 +92,4 @@ Build a small ledger API:
 - Can explain a transaction boundary, idempotency, and duplicate-delivery handling.
 - Can debug a slow query using its plan and justify index choices.
 - Can document operational failure behavior, monitoring, and recovery.
+- For backend roles, can demonstrate atomic updates and correctness under retries/duplicates in tests.

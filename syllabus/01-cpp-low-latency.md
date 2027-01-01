@@ -2,6 +2,19 @@
 
 This course targets C++17/20 concepts commonly used in systems and trading software. The exact standard and libraries differ by employer. Learn correctness and maintainability before low-level optimization.
 
+## What is mandatory?
+
+- **C++ quant developer / low-latency / trading systems roles:** modern C++ fundamentals, ownership/lifetimes, STL, debugging, testing, and performance measurement are core. Concurrency and networking are required where used by the target system.
+- **Hardware / FPGA roles:** digital design and HDL (not covered as a replacement by this C++ course) may be required.
+- **Quant research / trading / bank quant:** C++ is not universal. Learn it if target roles use it; otherwise prioritize Python or the language named by actual postings.
+- **All programmers:** correctness, readable code, debugging, tests, and version control are more fundamental than lock-free code or micro-optimizations.
+
+Do not treat every C++ feature or advanced performance technique as a hiring prerequisite. Learn the core language first, then deepen toward the role.
+
+## Prerequisites and sequence
+
+Know basic programming ideas (variables, conditions, loops, and functions); use [DSA Foundations](../drills/dsa/FOUNDATIONS.md) if needed. Within this course, learn language fundamentals and ownership first, then the standard library and tests, then memory/performance, and concurrency last.
+
 ## Toolchain and workflow
 
 - Compiler: GCC or Clang on Linux; MSVC is suitable for learning on Windows.
@@ -59,5 +72,6 @@ Suggested development build flags: `-Wall -Wextra -Wpedantic`; use AddressSaniti
 - Understand ownership and lifetimes well enough to avoid common memory errors.
 - Can use sanitizers and interpret their findings.
 - Can state benchmark conditions and distinguish observed results from general claims.
+- For C++ systems roles, can choose appropriate STL structures and explain their complexity and invalidation behavior.
 
 Practice checklist: [`../drills/cpp/README.md`](../drills/cpp/README.md). Machine details and measurements: [`../logs/latency-numbers.md`](../logs/latency-numbers.md).

@@ -2,19 +2,37 @@
 
 Python is widely used for analysis, prototyping, research pipelines, and tooling. Learn the language itself before leaning on scientific libraries, and learn the research method before reaching for machine learning.
 
+## What is mandatory?
+
+- **Any role that expects Python:** master the core language, functions, collections, debugging, and tests before libraries.
+- **Quant research / quant ML:** Python, NumPy or equivalent arrays, tabular data, plotting, SQL basics, reproducibility, and leakage-aware validation are core job skills.
+- **Quant trading:** Python is useful for analysis and simulations; whether it is an interview requirement depends on the desk.
+- **C++ quant development / low latency:** Python is useful for scripts and analysis, but it does not replace the required C++ and systems skills.
+- **Backend engineering:** learn the production language named by the role; this syllabus is not a replacement for backend-specific training.
+
+Do not treat PyTorch, distributed training, or every data library as mandatory. Add them only when the research problem or target role needs them.
+
+## Prerequisites and order
+
+Basic computer use is enough to start. Learn the core language and testing first; then collections/iteration; then tabular data and SQL; then research and modeling. Use the [beginner DSA path](../drills/dsa/FOUNDATIONS.md) if conditions, loops, functions, and lists are new.
+
 ## Syllabus
 
 | Unit | Topics to master | Practice evidence |
 |---|---|---|
-| 1. Core language | Values and types, control flow, functions, collections, comprehensions, exceptions, modules, imports, virtual environments | Small scripts with functions, input validation, and useful error messages |
-| 2. Data structures and iteration | Lists, tuples, dictionaries, sets, iterators, generators, unpacking, sorting, `collections` | Parse a stream incrementally; explain memory and time trade-offs |
-| 3. Reusable code | Classes where appropriate, dataclasses, type hints, protocols basics, package structure, CLI with `argparse` | A small command-line package with a clear interface |
-| 4. Testing and debugging | `pytest`, fixtures, parametrized tests, logging, debugging, exceptions, property-based testing basics | Tests for edge cases and deterministic expected results |
-| 5. Data analysis | NumPy arrays, broadcasting, vectorization, pandas or Polars, missing values, joins, grouping, datetime and time zones | Reproducible analysis with explicit schema and data-quality checks |
-| 6. Files and formats | CSV, JSON, Parquet, compression, schema evolution, streaming large files | Data reader that validates columns, types, and timestamps |
-| 7. Statistics and modeling | SciPy, regression, resampling, feature engineering, baseline models, scikit-learn; PyTorch only when the question warrants it | Compare against a simple baseline using valid splits and metrics |
+| 1. Core language | Values and types, control flow, functions, collections, exceptions, modules, imports, virtual environments | Small scripts with functions, input validation, and useful errors |
+| 2. Core data structures and iteration | Lists, tuples, dictionaries, sets, iterators, generators, sorting, `collections` | Parse a stream incrementally; explain memory and time trade-offs |
+| 3. Testing and debugging | `pytest`, fixtures, parametrized tests, logging, debugging, exceptions | Tests for edge cases and deterministic expected results |
+| 4. Reusable code | Type hints, dataclasses, package structure, CLI with `argparse`; classes when appropriate | A small command-line package with a clear interface |
+| 5. Files and formats | CSV, JSON, Parquet, compression, schema, streaming large files | Data reader that validates columns, types, and timestamps |
+| 6. Data analysis | NumPy arrays, broadcasting, vectorization, pandas or Polars, missing values, joins, grouping, datetime and time zones | Reproducible analysis with explicit schema and data-quality checks |
+| 7. Statistics and modeling | SciPy, regression, resampling, feature engineering, baselines, scikit-learn; PyTorch when justified | Compare with a simple baseline using valid splits and metrics |
 | 8. Research hygiene | Look-ahead, survivorship and selection bias, leakage, multiple testing, transaction costs, experiment tracking | Walk-forward experiment with costs, benchmark, and failure analysis |
-| 9. Performance and production | Profiling, memory use, vectorization, multiprocessing trade-offs, reproducible environments, configuration | Profile before optimization; produce repeatable CLI run and environment instructions |
+| 9. Performance and production | Profiling, memory use, vectorization, multiprocessing trade-offs, reproducible environments | Profile before optimizing; produce a repeatable run |
+
+### Core completion gate
+
+For quant research work, do not move to modeling until you can load and validate data, write tested transformations, explain missing-data choices, calculate a baseline, and split time-series data without future leakage.
 
 ## Quant workflow skills
 
