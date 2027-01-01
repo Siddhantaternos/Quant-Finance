@@ -37,7 +37,7 @@ This repository is a **structured roadmap**, not a random collection of links. I
 1. **Read this README** for the introduction and overall roadmap.
 2. **Choose your track** based on your target role using [role descriptions and skill profiles](CAREERS.md#1-role-guide).
 3. **Follow the [syllabus directory](syllabus/README.md)** for the recommended subject order and track-specific subsets. Each course page includes topics, resources, practice, and completion evidence.
-4. **New to coding or LeetCode?** Start with [DSA Foundations](drills/dsa/FOUNDATIONS.md); then use the [reasoning workbook](drills/dsa/WORKBOOK.md), [personal solution folders](drills/dsa/leetcode/README.md), and [spaced-repetition tracker](drills/dsa/PROGRESS.md). My active [LeetCode solutions repository](https://github.com/Siddhantaternos/LeetCode) is linked from the practice guide.
+4. **New to coding or LeetCode?** Start with [DSA Foundations](drills/dsa/FOUNDATIONS.md); then use the [reasoning workbook](drills/dsa/WORKBOOK.md), [personal solution folders](drills/dsa/leetcode/README.md), and [spaced-repetition tracker](drills/dsa/PROGRESS.md). Your notes and code are also available in the local [`LeetCode/` mirror](LeetCode/README.md), alongside the original [LeetCode solutions repository](https://github.com/Siddhantaternos/LeetCode).
 5. **Build projects** from the `projects/` folder to turn study into evidence.
 6. **Track your progress** using the logs in `logs/`.
 
@@ -98,7 +98,7 @@ For a step-by-step problem-solving method and a GitHub-tracked workspace for you
 
 [![LeetCode solutions progress](assets/leetcode-progress.svg)](https://github.com/Siddhantaternos/LeetCode)
 
-The green bar counts unique numbered Markdown problem files in my [LeetCode solutions repository](https://github.com/Siddhantaternos/LeetCode) toward a goal of **100**. It is a repository-based practice tracker, not LeetCode's official accepted-submission statistic. It refreshes daily; you can also run the [GitHub Actions workflow](.github/workflows/update-leetcode-progress.yml) manually.
+The green bar counts unique numbered Markdown problem files in my [LeetCode solutions repository](https://github.com/Siddhantaternos/LeetCode) toward a goal of **100**. It is a repository-based practice tracker, not LeetCode's official accepted-submission statistic. It refreshes daily; you can also run the [GitHub Actions workflow](.github/workflows/update-leetcode-progress.yml) manually. A Windows-compatible local mirror of my notes and solution code is in [`LeetCode/`](LeetCode/README.md); full problem prompts remain linked to the source repo and LeetCode.
 
 ### Pick a starting track
 
@@ -142,6 +142,7 @@ CAREERS.md         Role families, skill profiles, and example employers
 ROADMAP.md         Suggested sequence, milestones, and weekly routine
 syllabus/          Detailed curricula and video/resource lists
   README.md       Recommended course order and role-specific subsets
+LeetCode/          Local mirror of your numbered LeetCode solution code
 drills/            Structured practice for C++, DSA, and Python
   drills/dsa/      Reasoning workbook, progress tracker, and personal solutions
 projects/          Specifications, tests, reports, and implementation areas
