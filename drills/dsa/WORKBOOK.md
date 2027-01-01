@@ -2,6 +2,20 @@
 
 Use this page for every new problem. The aim is to build a repeatable thinking process: understand the task, discover structure, justify an algorithm, implement it carefully, and learn from what went wrong.
 
+> **New to coding or LeetCode feels too hard?** Start with [`FOUNDATIONS.md`](FOUNDATIONS.md) first. It teaches the reasoning and basic programming needed before interview-style problems.
+
+## Watch before problem practice
+
+These are direct links to specific videos, ordered from computational thinking to basic algorithms. Watch actively: pause, predict, trace, and attempt the exercise before continuing.
+
+1. [CS50x 2024 - Lecture 0 - Scratch](https://youtu.be/3LPJfIKxwWc) — Inputs/outputs, decomposition, algorithms, pseudocode, conditions, and loops.
+2. [CS50x 2024 - Lecture 1 - C](https://youtu.be/cwtpLIWylAw) — Variables, conditionals, loops, and translating ideas into code.
+3. [CS50x 2024 - Lecture 2 - Arrays](https://youtu.be/4vU4aEFmTSo) — Arrays, strings, and reasoning over collections.
+4. [CS50x 2024 - Lecture 3 - Algorithms](https://youtu.be/jZzyERW7h1A) — Searching, sorting, recursion, and algorithmic running time.
+5. [Visualization and Comparison of Sorting Algorithms](https://youtu.be/ZZuD6iUe3Pc) — Visual intuition for sorting; predict each comparison and swap.
+
+For the beginner route, exercises, and readiness checks before LeetCode, see [`FOUNDATIONS.md`](FOUNDATIONS.md).
+
 ## The reasoning loop
 
 ```mermaid

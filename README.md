@@ -37,7 +37,7 @@ This repository is a **structured roadmap**, not a random collection of links. I
 1. **Read this README** for the introduction and overall roadmap.
 2. **Choose your track** based on your target role using [role descriptions and skill profiles](CAREERS.md#1-role-guide).
 3. **Follow the [syllabus directory](syllabus/README.md)** for the recommended subject order and track-specific subsets. Each course page includes topics, resources, practice, and completion evidence.
-4. **Practice DSA from scratch** with the [reasoning workbook](drills/dsa/WORKBOOK.md), [personal LeetCode solution folders](drills/dsa/leetcode/README.md), and [spaced-repetition tracker](drills/dsa/PROGRESS.md).
+4. **New to coding or LeetCode?** Start with [DSA Foundations](drills/dsa/FOUNDATIONS.md); then use the [reasoning workbook](drills/dsa/WORKBOOK.md), [personal solution folders](drills/dsa/leetcode/README.md), and [spaced-repetition tracker](drills/dsa/PROGRESS.md).
 5. **Build projects** from the `projects/` folder to turn study into evidence.
 6. **Track your progress** using the logs in `logs/`.
 

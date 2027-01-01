@@ -1,23 +1,27 @@
 # DSA Practice Lab
 
-This folder is your personal, from-scratch problem-solving workspace. Use LeetCode or another judge to choose problems, then keep **your own reasoning notes and implementations** here so your learning history lives beside the quant-finance roadmap.
+This folder is your personal, from-scratch problem-solving workspace. If you are new to programming or find LeetCode overwhelming, begin with [`FOUNDATIONS.md`](FOUNDATIONS.md)—it starts with logical decomposition and tiny exercises, then introduces coding and DSA gradually. LeetCode comes later, once you are ready.
+
+Use LeetCode or another judge to choose problems, then keep **your own reasoning notes and implementations** here so your learning history lives beside the quant-finance roadmap.
 
 > This is not a copy or fork of LeetCode's platform or problem library. Do not copy full problem statements, editorials, examples, or other protected content into this repository. Record the problem title/URL, constraints in your own words, your reasoning, and code you wrote yourself; respect each site's terms.
 
 ## A simple loop
 
-1. Pick a problem that fits the current pattern in [`../../syllabus/02-dsa-zero-ai.md`](../../syllabus/02-dsa-zero-ai.md).
-2. Read [`WORKBOOK.md`](WORKBOOK.md) before coding. Spend the first attempt thinking on paper or in a blank file.
-3. Make one folder per problem using the note template in [`templates/problem-notes.md`](templates/problem-notes.md).
-4. Put your implementation in the matching pattern folder under [`leetcode/`](leetcode/).
-5. Update [`PROGRESS.md`](PROGRESS.md), including re-solve dates and whether you used a hint.
-6. Commit your own work regularly so GitHub becomes a visible record of what you can explain and implement.
+1. If you are a beginner, complete the readiness checks in [`FOUNDATIONS.md`](FOUNDATIONS.md) before starting interview-style problems.
+2. Pick a problem that fits the current pattern in [`../../syllabus/02-dsa-zero-ai.md`](../../syllabus/02-dsa-zero-ai.md).
+3. Read [`WORKBOOK.md`](WORKBOOK.md) before coding. Spend the first attempt thinking on paper or in a blank file.
+4. Make one folder per problem using the note template in [`templates/problem-notes.md`](templates/problem-notes.md).
+5. Put your implementation in the matching pattern folder under [`leetcode/`](leetcode/).
+6. Update [`PROGRESS.md`](PROGRESS.md), including re-solve dates and whether you used a hint.
+7. Commit your own work regularly so GitHub becomes a visible record of what you can explain and implement.
 
 ## Folder layout
 
 ```text
 dsa/
 ├── README.md                 This index
+├── FOUNDATIONS.md            Beginner path before LeetCode
 ├── WORKBOOK.md               Step-by-step reasoning method
 ├── PROGRESS.md               Attempt and spaced-repetition tracker
 ├── templates/

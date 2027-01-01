@@ -2,6 +2,8 @@
 
 DSA supports technical interviews and reliable engineering. Learn to choose a data structure from the workload, prove why an algorithm works, and explain its time and space costs. The goal is understanding and transfer—not a leaderboard count.
 
+> **If LeetCode feels too advanced:** pause here and complete the [DSA Foundations beginner path](../drills/dsa/FOUNDATIONS.md) first. It starts with decomposition, tracing, conditions, loops, and tiny original exercises before interview-style problems.
+
 ## Foundations
 
 - Big-O, Big-Theta, and Big-Omega; worst, average, and amortized analysis.
