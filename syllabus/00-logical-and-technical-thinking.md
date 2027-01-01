@@ -21,6 +21,145 @@ By the end, you should be able to:
 
 None. If you have not written code before, pair this syllabus with [DSA Foundations](../drills/dsa/FOUNDATIONS.md) and choose one beginner-friendly language. Use small exercises rather than LeetCode at the beginning.
 
+## Course index
+
+Follow the levels **in order**. Each level has a specific video, practice assignment, and readiness gate. Rewatching is fine; move on when you can do the gate without copying.
+
+| Sequence | Level | Main goal | Video |
+|---:|---|---|---|
+| 0 | [Basic: Think in steps](#basic-think-in-steps) | Understand a task, inputs/outputs, algorithms, and pseudocode before coding | [CS50x 2024 - Lecture 0 - Scratch](https://youtu.be/3LPJfIKxwWc) |
+| 1 | [Level 1: Code the steps](#level-1-code-the-steps) | Use variables, conditions, loops, and functions | [CS50x 2024 - Lecture 1 - C](https://youtu.be/cwtpLIWylAw) |
+| 2 | [Level 2: Reason about collections](#level-2-reason-about-collections) | Trace arrays, strings, indexes, and simple searches | [CS50x 2024 - Lecture 2 - Arrays](https://youtu.be/4vU4aEFmTSo) |
+| 3 | [Level 3: Think in algorithms](#level-3-think-in-algorithms) | Compare approaches, reason about correctness and running time | [CS50x 2024 - Lecture 3 - Algorithms](https://youtu.be/jZzyERW7h1A) |
+
+### How to use every video
+
+1. Watch only the section related to the current level; pause often.
+2. Before the instructor reveals a step, predict what should happen next.
+3. After the video, close it and write the idea in your own words.
+4. Do that level's exercises without copying code or notes.
+5. Use the readiness gate. If it is not comfortable yet, repeat the level with smaller examples.
+6. Tick the level as complete only after you can demonstrate the skill from a blank page.
+
+You can learn the concepts in C, C++, or Python. The CS50 lectures use C; focus first on the language-independent logic, then implement the exercises in **one** language of your choice.
+
+## Basic: Think in steps
+
+**Watch:** [CS50x 2024 - Lecture 0 - Scratch](https://youtu.be/3LPJfIKxwWc)<br>
+**Course notes:** [CS50x Week 0 - Scratch and computational thinking](https://cs50.harvard.edu/x/2024/weeks/0/)
+
+**Learn**
+- What a problem's inputs and outputs are.
+- How to turn a goal into a finite sequence of clear instructions.
+- How to break a large task into smaller tasks.
+- What an algorithm and pseudocode are.
+- How to trace a sequence by hand.
+
+**Do without coding**
+- Write instructions to find the largest of three numbers. Make each instruction precise enough that another person can follow it literally.
+- Trace a running total for `[4, 1, 7]`; show the total after each value.
+- For a list of temperatures, write down the input, requested output, assumptions, and one edge case.
+
+**Ready for Level 1 when**
+- [ ] You can explain the input and output of a small task.
+- [ ] You can write ordered steps without leaving decisions implicit.
+- [ ] You can trace changing values on paper and predict the result.
+
+## Level 1: Code the steps
+
+**Watch:** [CS50x 2024 - Lecture 1 - C](https://youtu.be/cwtpLIWylAw)<br>
+**Course notes:** [CS50x Week 1 - C](https://cs50.harvard.edu/x/2024/weeks/1/)
+
+**Learn**
+- Values, variables, expressions, and assignment.
+- Comparisons and Boolean conditions.
+- `if / else` decisions.
+- `for` and `while` loops, updates, and stopping conditions.
+- Functions: inputs, return values, and one clear responsibility.
+
+**Build**
+- A function that classifies a number as negative, zero, or positive.
+- A loop that counts how many numbers meet a condition.
+- A function that converts minutes to hours and remaining minutes.
+- A multiplication table for a chosen number.
+
+Trace every loop with a small table: counter, current value, decision, and state after the step.
+
+**Ready for Level 2 when**
+- [ ] You can write and call a function with inputs and a return value.
+- [ ] You can explain what changes during each loop iteration.
+- [ ] You can state why the loop stops.
+- [ ] You can test at least one boundary case.
+
+## Level 2: Reason about collections
+
+**Watch:** [CS50x 2024 - Lecture 2 - Arrays](https://youtu.be/4vU4aEFmTSo)<br>
+**Course notes:** [CS50x Week 2 - Arrays](https://cs50.harvard.edu/x/2024/weeks/2/)
+
+**Learn**
+- Arrays/lists and strings as ordered collections.
+- Indexes, valid bounds, and off-by-one errors.
+- Visiting each item with a loop.
+- Maintaining state such as a count, sum, current maximum, or found/not-found flag.
+- Simple linear search.
+
+**Build**
+- Find the sum, minimum, and maximum of a list.
+- Count how many times a target appears.
+- Return the first index of a target, or report that it is absent.
+- Count vowels in a word.
+- Check a palindrome using a clearly stated rule about spaces and letter case.
+
+For each, test the smallest input, repeated values, and a case where the target is missing.
+
+**Ready for Level 3 when**
+- [ ] You can explain what each index refers to.
+- [ ] You can trace a scan over a list without losing track of state.
+- [ ] You can handle the first and last positions correctly.
+- [ ] You can describe and test the not-found case.
+
+## Level 3: Think in algorithms
+
+**Watch in order**
+1. [CS50x 2024 - Lecture 3 - Algorithms](https://youtu.be/jZzyERW7h1A)<br>
+   [Course notes: CS50x Week 3 - Algorithms](https://cs50.harvard.edu/x/2024/weeks/3/)
+2. [Visualization and Comparison of Sorting Algorithms](https://youtu.be/ZZuD6iUe3Pc)<br>
+   Pause and predict each comparison or swap.
+
+**Learn**
+- Brute force: first find a simple correct solution.
+- Linear search and binary search; binary search requires sorted data or another proven monotone condition.
+- Sorting by comparing and moving items.
+- Correctness: why an algorithm cannot miss a valid answer.
+- Basic growth: constant, linear, and quadratic work.
+- Recursion and base cases at an introductory level.
+- The idea that a data structure is a way to organize remembered information for useful operations.
+
+**Build and compare**
+- Find an item by scanning; count how many items may be inspected.
+- On a sorted list, trace binary search and state why each discarded half cannot contain the answer.
+- Find a pair meeting a rule with nested loops; count comparisons for increasing input sizes.
+- Sort a tiny list using two simple methods; count comparisons and swaps.
+- For every method, record: input size, steps that repeat, extra memory, and why it is correct.
+
+**Ready for beginner DSA / Easy LeetCode when**
+- [ ] You can restate a new problem and create your own small example.
+- [ ] You can describe a brute-force solution before guessing a pattern.
+- [ ] You can trace code and test ordinary, smallest, and edge cases.
+- [ ] You can explain correctness and estimate time/space at a basic level.
+- [ ] You can implement loops, functions, and list/string operations without copying.
+
+If these are not ready, return to the relevant level. Do not force a jump to Medium/Hard questions.
+
+### Level completion tracker
+
+- [ ] Basic: Think in steps
+- [ ] Level 1: Code the steps
+- [ ] Level 2: Reason about collections
+- [ ] Level 3: Think in algorithms
+
+Record dates, re-solves, and lessons in the [DSA progress tracker](../drills/dsa/PROGRESS.md).
+
 ## A repeatable thinking framework
 
 Use this sequence whenever you face an unfamiliar task:
@@ -38,7 +177,7 @@ Use this sequence whenever you face an unfamiliar task:
 
 If you cannot explain the steps in plain language, writing more code usually makes the confusion harder to see.
 
-## Course sequence
+## Skill map by prerequisite order
 
 | Unit | Concepts to learn | Practice | Move on when you can… |
 |---|---|---|---|
@@ -53,18 +192,18 @@ If you cannot explain the steps in plain language, writing more code usually mak
 | 9. Debugging and testing | Expected vs actual behavior, minimal failing input, boundary tests, assertions, logs | Deliberately introduce an off-by-one bug; find the smallest failing case and repair it | Reproduce and localize a bug before editing the implementation |
 | 10. Refinement and communication | Complexity, trade-offs, readability, code review, explaining decisions | Explain one solution in two minutes; improve names or structure without changing behavior | Discuss correctness first, then complexity and trade-offs |
 
-## Practice ladder: from ordinary tasks to algorithms
+## Additional exercise bank
 
-Do these in order. For each task, first solve a tiny example by hand, write steps in plain language, then pseudocode, then code, then tests.
+Use these extra exercises alongside the corresponding level above. For each task, solve a tiny example by hand, write steps in plain language, then pseudocode, code, and tests.
 
-### Level A - Decisions and arithmetic
+### Decisions and arithmetic
 
 - Classify a number as negative, zero, or positive.
 - Given three numbers, return the largest.
 - Convert a number of minutes into hours and remaining minutes.
 - Given a price and a fee rate, calculate the fee and final amount; state rounding assumptions.
 
-### Level B - Repetition and accumulation
+### Repetition and accumulation
 
 - Add all values in a list.
 - Count how many values satisfy a condition.
@@ -72,7 +211,7 @@ Do these in order. For each task, first solve a tiny example by hand, write step
 - Calculate a running total and show the total after each item.
 - Given daily returns, calculate cumulative value for a tiny sequence, stating the compounding rule.
 
-### Level C - Searching and strings
+### Searching and strings
 
 - Find whether a target appears in a list.
 - Return the first index of a target, or a clear not-found result.
@@ -80,16 +219,16 @@ Do these in order. For each task, first solve a tiny example by hand, write step
 - Check whether a string is a palindrome under a clearly stated case/space rule.
 - Reverse a list or string, first using a new result and later in place.
 
-### Level D - Compare approaches
+### Compare approaches
 
 - Count how often each value occurs, first with nested loops and later with a map.
 - Determine whether two lists contain the same multiset of values.
 - Find a pair meeting a simple rule using a brute-force nested loop; then describe which repeated work could be avoided.
 - Sort a few values by hand using two different elementary strategies and count comparisons.
 
-### Level E - Small algorithmic patterns
+### Beyond Level 3: introductory patterns
 
-Only after Levels A-D feel manageable:
+Only after you pass the Level 3 readiness gate:
 
 - Use two pointers to inspect a sorted list from both ends.
 - Use a sliding window to maintain a property of a contiguous range.
@@ -154,17 +293,9 @@ Use 30-60 minutes per session, 4-5 days per week if practical. Adjust to your ci
 
 Keep a small notebook or use the [DSA progress tracker](../drills/dsa/PROGRESS.md). Consistency and retrieval matter more than long sessions.
 
-## Videos and resources
+## Video/course reference
 
-Watch actively and pause to predict the next step. These are direct links to introductory lectures:
-
-1. [CS50x 2024 - Lecture 0 - Scratch](https://youtu.be/3LPJfIKxwWc) - computational thinking, inputs/outputs, algorithms, pseudocode, functions, conditions, and loops.
-2. [CS50x 2024 - Lecture 1 - C](https://youtu.be/cwtpLIWylAw) - variables, expressions, conditionals, loops, and translating a plan into code.
-3. [CS50x 2024 - Lecture 2 - Arrays](https://youtu.be/4vU4aEFmTSo) - arrays, strings, memory, and processing collections.
-4. [CS50x 2024 - Lecture 3 - Algorithms](https://youtu.be/jZzyERW7h1A) - searching, sorting, recursion, and running time.
-5. [Visualization and Comparison of Sorting Algorithms](https://youtu.be/ZZuD6iUe3Pc) - visual intuition; pause and predict comparisons and swaps.
-
-Course exercises:
+- Use the **direct video links in the course index and each level above**; the index is the canonical watch order.
 - [CS50x Week 0: Scratch and computational thinking](https://cs50.harvard.edu/x/2024/weeks/0/)
 - [CS50x Week 1: C fundamentals](https://cs50.harvard.edu/x/2024/weeks/1/)
 - [CS50x Week 2: Arrays](https://cs50.harvard.edu/x/2024/weeks/2/)
