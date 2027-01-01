@@ -14,7 +14,7 @@ Do not treat PyTorch, distributed training, or every data library as mandatory. 
 
 ## Prerequisites and order
 
-Basic computer use is enough to start. Learn the core language and testing first; then collections/iteration; then tabular data and SQL; then research and modeling. Use the [beginner DSA path](../drills/dsa/FOUNDATIONS.md) if conditions, loops, functions, and lists are new.
+Basic computer use is enough to start. Learn the core language and testing first; then collections/iteration; then tabular data and SQL; then research and modeling. Use the [beginner DSA path](../supporting-materials/drills/dsa/FOUNDATIONS.md) if conditions, loops, functions, and lists are new.
 
 ## Syllabus
 
@@ -47,7 +47,7 @@ For quant research work, do not move to modeling until you can load and validate
 
 ## Starter exercises
 
-The blank-file practice list is in [`../drills/python/README.md`](../drills/python/README.md). Suggested order:
+The blank-file practice list is in [`README.md`](../supporting-materials/drills/python/README.md). Suggested order:
 
 1. Parse a CSV and validate its schema.
 2. Calculate rolling statistics with a clear warm-up policy.

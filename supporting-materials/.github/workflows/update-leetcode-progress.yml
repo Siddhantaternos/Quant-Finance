@@ -1,3 +1,4 @@
+# Archived under supporting-materials; GitHub only runs workflows from root .github/workflows.
 name: Update LeetCode progress
 
 on:
@@ -8,8 +9,8 @@ on:
     branches:
       - main
     paths:
-      - "scripts/update_leetcode_progress.py"
-      - ".github/workflows/update-leetcode-progress.yml"
+      - "supporting-materials/scripts/update_leetcode_progress.py"
+      - "supporting-materials/.github/workflows/update-leetcode-progress.yml"
 
 permissions:
   contents: write
@@ -23,12 +24,12 @@ jobs:
         with:
           python-version: "3.x"
       - name: Fetch solution count and generate progress bar
-        run: python scripts/update_leetcode_progress.py
+        run: python supporting-materials/scripts/update_leetcode_progress.py
       - name: Publish changed progress image
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/leetcode-progress.svg
+          git add supporting-materials/assets/leetcode-progress.svg
           if git diff --cached --quiet; then
             echo "Progress image is already up to date."
           else

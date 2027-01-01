@@ -2,7 +2,7 @@
 
 DSA supports technical interviews and reliable engineering. Learn to choose a data structure from the workload, prove why an algorithm works, and explain its time and space costs. The goal is understanding and transfer—not a leaderboard count.
 
-> **If LeetCode feels too advanced:** pause here and complete the [DSA Foundations beginner path](../drills/dsa/FOUNDATIONS.md) first. It starts with decomposition, tracing, conditions, loops, and tiny original exercises before interview-style problems.
+> **If LeetCode feels too advanced:** pause here and complete the [DSA Foundations beginner path](../supporting-materials/drills/dsa/FOUNDATIONS.md) first. It starts with decomposition, tracing, conditions, loops, and tiny original exercises before interview-style problems.
 
 For worked practice, see the [LeetCode solutions repository](https://github.com/Siddhantaternos/LeetCode). Its file-based progress is shown in the [main roadmap](../README.md#my-leetcode-progress); use the reasoning and re-solve criteria below to measure mastery, not just file count.
 
@@ -17,7 +17,7 @@ Do not treat every advanced structure below as mandatory. Core interview pattern
 
 ## Prerequisites
 
-Before interview-style questions, be able to write variables, conditions, loops, functions, and simple list/string operations. If not, begin with [DSA Foundations](../drills/dsa/FOUNDATIONS.md). Then proceed through this syllabus in order.
+Before interview-style questions, be able to write variables, conditions, loops, functions, and simple list/string operations. If not, begin with [DSA Foundations](../supporting-materials/drills/dsa/FOUNDATIONS.md). Then proceed through this syllabus in order.
 
 ## Core concepts to master
 
@@ -56,7 +56,7 @@ Before interview-style questions, be able to write variables, conditions, loops,
 
 ## Practice protocol
 
-Use the full [`DSA reasoning workbook`](../drills/dsa/WORKBOOK.md) for a repeatable, from-scratch approach and [`DSA progress tracker`](../drills/dsa/PROGRESS.md) to plan spaced re-solves.
+Use the full [`DSA reasoning workbook`](../supporting-materials/drills/dsa/WORKBOOK.md) for a repeatable, from-scratch approach and [`DSA progress tracker`](../supporting-materials/drills/dsa/PROGRESS.md) to plan spaced re-solves.
 
 1. Restate the input, output, constraints, and edge cases.
 2. Spend 10-20 minutes forming an approach before looking for hints.
@@ -64,7 +64,7 @@ Use the full [`DSA reasoning workbook`](../drills/dsa/WORKBOOK.md) for a repeata
 4. Identify the bottleneck; choose a structure or invariant that improves it.
 5. Implement from a blank file, then test edge cases.
 6. Explain correctness and complexity out loud.
-7. Record time, approach, and exact error in [`../logs/dsa-mistake-log.md`](../logs/dsa-mistake-log.md).
+7. Record time, approach, and exact error in [`dsa-mistake-log.md`](../supporting-materials/logs/dsa-mistake-log.md).
 8. Re-solve difficult or hinted problems after roughly 3 and 14 days.
 
 Using an editorial after a serious attempt is a learning tool. Close it before re-implementing; do not count a copied solution as independent mastery.
@@ -105,4 +105,4 @@ Do not move on just because you reached a number. For each core pattern, be able
 - Have tests for edge cases and a mistake log with successful re-solves.
 - Be able to compare two reasonable approaches and their trade-offs.
 
-Keep your own implementations and reasoning notes under [`../drills/dsa/leetcode/`](../drills/dsa/leetcode/). The practice folder intentionally does not mirror or redistribute problem statements.
+Keep your own implementations and reasoning notes under [`leetcode`](../supporting-materials/drills/dsa/leetcode). The practice folder intentionally does not mirror or redistribute problem statements.

@@ -4,14 +4,14 @@ This folder is your personal, from-scratch problem-solving workspace. If you are
 
 Use LeetCode or another judge to choose problems, then keep **your own reasoning notes and implementations** here so your learning history lives beside the quant-finance roadmap.
 
-My active solutions are in the separate [LeetCode practice repository](https://github.com/Siddhantaternos/LeetCode), with notes and solution code mirrored in the repository's top-level [`LeetCode/` folder](../../LeetCode/README.md). The mirror omits full problem statements and examples, and uses Windows-safe filenames; follow its source links for the original prompts. The progress bar on the [main roadmap](../../README.md#my-leetcode-progress) counts unique numbered Markdown files in the original repository toward 100; it is not an official accepted-submission count.
+My active solutions are in the separate [LeetCode practice repository](https://github.com/Siddhantaternos/LeetCode), with notes and solution code mirrored in the repository's top-level [`LeetCode/` folder](../../../LeetCode/README.md). The mirror omits full problem statements and examples, and uses Windows-safe filenames; follow its source links for the original prompts. The progress bar on the [main roadmap](../../../README.md#my-leetcode-progress) counts unique numbered Markdown files in the original repository toward 100; it is not an official accepted-submission count.
 
 > This is not a copy or fork of LeetCode's platform or problem library. Do not copy full problem statements, editorials, examples, or other protected content into this repository. Record the problem title/URL, constraints in your own words, your reasoning, and code you wrote yourself; respect each site's terms.
 
 ## A simple loop
 
 1. If you are a beginner, complete the readiness checks in [`FOUNDATIONS.md`](FOUNDATIONS.md) before starting interview-style problems.
-2. Pick a problem that fits the current pattern in [`../../syllabus/02-dsa-zero-ai.md`](../../syllabus/02-dsa-zero-ai.md).
+2. Pick a problem that fits the current pattern in [`02-dsa-zero-ai.md`](../../../syllabus/02-dsa-zero-ai.md).
 3. Read [`WORKBOOK.md`](WORKBOOK.md) before coding. Spend the first attempt thinking on paper or in a blank file.
 4. Make one folder per problem using the note template in [`templates/problem-notes.md`](templates/problem-notes.md).
 5. Put your implementation in the matching pattern folder under [`leetcode/`](leetcode/).
@@ -61,7 +61,7 @@ Work in your local repository, then use small commits to publish your progress:
 
 ```powershell
 git status
-git add drills/dsa
+git add supporting-materials/drills/dsa
 git commit -m "Add DSA practice: problem slug"
 git push
 ```
@@ -77,4 +77,4 @@ You can make one commit per problem or one per focused study session. Do not inc
 - You can reproduce the solution after a delay without copying.
 - You can recognize when the same idea applies to a different-looking problem.
 
-See the [full DSA syllabus](../../syllabus/02-dsa-zero-ai.md) for topic order and resources, and the [DSA mistake log](../../logs/dsa-mistake-log.md) for recurring failure modes.
+See the [full DSA syllabus](../../../syllabus/02-dsa-zero-ai.md) for topic order and resources, and the [DSA mistake log](../../logs/dsa-mistake-log.md) for recurring failure modes.

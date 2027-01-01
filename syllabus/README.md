@@ -37,7 +37,7 @@ The numbered stages below are the learning order; the syllabus filenames retain 
 | Step | Course | Prerequisites | What must be mastered here before moving on |
 |---:|---|---|---|
 | 0 | [Logical and technical thinking](00-logical-and-technical-thinking.md) | None | Break down new tasks, trace state, test edge cases, and debug from evidence |
-| 0A | [Beginner logic and coding foundations](../drills/dsa/FOUNDATIONS.md) | None | Trace values; express steps; use conditions, loops, functions, and simple lists; test small cases |
+| 0A | [Beginner logic and coding foundations](../supporting-materials/drills/dsa/FOUNDATIONS.md) | None | Trace values; express steps; use conditions, loops, functions, and simple lists; test small cases |
 | 1A | [Quantitative mathematics](03-quant-math.md) - prerequisite/core units | Arithmetic, algebra, and functions | Probability, expected value, uncertainty, and foundational linear algebra at target-role depth |
 | 1B | [Python for quantitative research](04-python-quant.md) - core language units | Basic computer use; start with core language if new | Variables, conditions, loops, functions, collections, debugging, and tests |
 | 2 | [Data structures and algorithms](02-dsa-zero-ai.md) | Stage 0 reasoning and basic programming syntax | Complexity, arrays/strings, hashing, sorting/searching, core patterns, correctness, and edge-case testing |
@@ -91,4 +91,4 @@ Do not skip the core for your chosen target, but do not attempt to master every 
 - Suggested books are optional references; library and open course materials are suitable.
 - A completed playlist is not mastery. Evidence is independent recall, problem solving, implementation, and explanation.
 
-Return to the [main repository guide](../README.md), [study roadmap](../ROADMAP.md), [beginner DSA path](../drills/dsa/FOUNDATIONS.md), or [career guide](../CAREERS.md).
+Return to the [main repository guide](../README.md), [study roadmap](../supporting-materials/ROADMAP.md), [beginner DSA path](../supporting-materials/drills/dsa/FOUNDATIONS.md), or [career guide](../supporting-materials/CAREERS.md).

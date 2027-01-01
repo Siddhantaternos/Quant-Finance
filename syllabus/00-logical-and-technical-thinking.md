@@ -19,7 +19,7 @@ By the end, you should be able to:
 
 ## Prerequisites
 
-None. If you have not written code before, pair this syllabus with [DSA Foundations](../drills/dsa/FOUNDATIONS.md) and choose one beginner-friendly language. Use small exercises rather than LeetCode at the beginning.
+None. If you have not written code before, pair this syllabus with [DSA Foundations](../supporting-materials/drills/dsa/FOUNDATIONS.md) and choose one beginner-friendly language. Use small exercises rather than LeetCode at the beginning.
 
 ## Course index
 
@@ -158,7 +158,7 @@ If these are not ready, return to the relevant level. Do not force a jump to Med
 - [ ] Level 2: Reason about collections
 - [ ] Level 3: Think in algorithms
 
-Record dates, re-solves, and lessons in the [DSA progress tracker](../drills/dsa/PROGRESS.md).
+Record dates, re-solves, and lessons in the [DSA progress tracker](../supporting-materials/drills/dsa/PROGRESS.md).
 
 ## A repeatable thinking framework
 
@@ -291,7 +291,7 @@ Use 30-60 minutes per session, 4-5 days per week if practical. Adjust to your ci
 | 4 | Re-solve a previous exercise without looking; then change one requirement | What transferred and what did not |
 | 5 | Review a bug or compare two approaches; explain the trade-off aloud | Next practice target |
 
-Keep a small notebook or use the [DSA progress tracker](../drills/dsa/PROGRESS.md). Consistency and retrieval matter more than long sessions.
+Keep a small notebook or use the [DSA progress tracker](../supporting-materials/drills/dsa/PROGRESS.md). Consistency and retrieval matter more than long sessions.
 
 ## Video/course reference
 
@@ -315,11 +315,11 @@ You are ready to move from this syllabus into regular DSA practice when you can:
 - Explain what your state means and why the result is correct.
 - Debug one failure by finding a minimal counterexample.
 
-Then continue to the [DSA syllabus](02-dsa-zero-ai.md), the [from-scratch DSA workbook](../drills/dsa/WORKBOOK.md), and only then beginner LeetCode questions as appropriate.
+Then continue to the [DSA syllabus](02-dsa-zero-ai.md), the [from-scratch DSA workbook](../supporting-materials/drills/dsa/WORKBOOK.md), and only then beginner LeetCode questions as appropriate.
 
 ## Related courses
 
-- [Beginner DSA foundations and gentle LeetCode on-ramp](../drills/dsa/FOUNDATIONS.md)
+- [Beginner DSA foundations and gentle LeetCode on-ramp](../supporting-materials/drills/dsa/FOUNDATIONS.md)
 - [Data structures and algorithm patterns](02-dsa-zero-ai.md)
 - [Python for quantitative research](04-python-quant.md)
 - [C++ programming and performance engineering](01-cpp-low-latency.md)

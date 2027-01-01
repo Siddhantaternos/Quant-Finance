@@ -174,4 +174,4 @@ Answer these in your note:
 4. What is the smallest test that would have caught my bug?
 5. What superficially similar problem would use a different approach?
 
-Use [`templates/problem-notes.md`](templates/problem-notes.md) for a copyable record. Keep the overall review in [`PROGRESS.md`](PROGRESS.md) and recurring mistakes in [`../../logs/dsa-mistake-log.md`](../../logs/dsa-mistake-log.md).
+Use [`problem-notes.md`](templates/problem-notes.md) for a copyable record. Keep the overall review in [`PROGRESS.md`](PROGRESS.md) and recurring mistakes in [`dsa-mistake-log.md`](../../logs/dsa-mistake-log.md).

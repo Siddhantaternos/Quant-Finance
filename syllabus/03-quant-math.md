@@ -22,7 +22,7 @@ Before advanced topics, be comfortable with:
 - Basic trigonometry; complex numbers when a topic requires them.
 - Algebraic manipulation without relying on a calculator for every step.
 
-**Practice:** estimate values, rearrange equations, check units, and explain each step. Record recurring errors in [`../logs/math-error-log.md`](../logs/math-error-log.md).
+**Practice:** estimate values, rearrange equations, check units, and explain each step. Record recurring errors in [`math-error-log.md`](../supporting-materials/logs/math-error-log.md).
 
 ## Course sequence and dependencies
 
@@ -94,7 +94,7 @@ Do not memorize a formula without knowing its assumptions. For example, a sample
 - State assumptions, units, and edge cases.
 - Keep a derivation notebook and re-derive key results from a blank page.
 - Review errors after roughly 3 and 14 days.
-- Log recurring issues in [`../logs/math-error-log.md`](../logs/math-error-log.md).
+- Log recurring issues in [`math-error-log.md`](../supporting-materials/logs/math-error-log.md).
 
 ## Further reading
 

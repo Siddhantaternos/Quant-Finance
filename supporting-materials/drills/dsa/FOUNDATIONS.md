@@ -140,7 +140,7 @@ For every task, test an ordinary example, the smallest valid input, duplicates, 
 
 ## Then begin LeetCode gently
 
-When you are ready, choose a beginner problem and record your own attempt in the [LeetCode practice repository](https://github.com/Siddhantaternos/LeetCode). Use the [Quant-Finance progress bar](../../README.md#my-leetcode-progress) as a file-count snapshot, not as a substitute for the independent reasoning checks below.
+When you are ready, choose a beginner problem and record your own attempt in the [LeetCode practice repository](https://github.com/Siddhantaternos/LeetCode). Use the [Quant-Finance progress bar](../../../README.md#my-leetcode-progress) as a file-count snapshot, not as a substitute for the independent reasoning checks below.
 
 Once you pass the readiness check:
 
@@ -148,15 +148,15 @@ Once you pass the readiness check:
 2. Attempt one at a time; do not open a solution or hints during your first thinking period.
 3. If you cannot make progress, write exactly what is unclear. Return to the matching stage above rather than guessing code.
 4. Use the [problem-solving workbook](WORKBOOK.md) once you start structured problems.
-5. Save your own notes and code under [`leetcode/`](leetcode/), and record attempts in [`PROGRESS.md`](PROGRESS.md).
+5. Save your own notes and code under [`leetcode`](leetcode), and record attempts in [`PROGRESS.md`](PROGRESS.md).
 6. After a hint, close it and reimplement from memory later. Mark it `hinted` until you have independently re-solved it after a delay.
 
 Avoid jumping directly into Medium/Hard, timed interview sets, dynamic programming, or advanced graph problems. Those become useful later, after the basic reasoning loop is comfortable.
 
 ## Choose your first language
 
-- **C++ target:** use C++ for the small exercises and learn input/output, variables, conditions, loops, functions, `vector`, strings, and debugging. See the [C++ syllabus](../../syllabus/01-cpp-low-latency.md).
-- **Python target:** use Python to focus on problem decomposition without C++ syntax getting in the way. Learn variables, conditions, loops, functions, lists, dictionaries, and testing. See the [Python syllabus](../../syllabus/04-python-quant.md).
+- **C++ target:** use C++ for the small exercises and learn input/output, variables, conditions, loops, functions, `vector`, strings, and debugging. See the [C++ syllabus](../../../syllabus/01-cpp-low-latency.md).
+- **Python target:** use Python to focus on problem decomposition without C++ syntax getting in the way. Learn variables, conditions, loops, functions, lists, dictionaries, and testing. See the [Python syllabus](../../../syllabus/04-python-quant.md).
 - Pick one language for the first 10 exercises. The reasoning transfers; switching languages during every problem adds avoidable friction.
 
 ## Daily practice session (30-60 minutes)

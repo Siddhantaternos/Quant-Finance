@@ -208,14 +208,14 @@ The skills listed here are typical preparation areas based on the role families 
 3. Make a skill matrix: repeated requirements, current evidence, and the next gap to close.
 4. Build projects that directly demonstrate the repeated requirements; do not pad a portfolio with unfinished demos.
 5. Practice the interview format for that role: coding, probability, research critique, systems design, market reasoning, or a mixture.
-6. Track applications and outcomes in [`logs/outreach-pipeline.md`](logs/outreach-pipeline.md), and update your plan from evidence.
+6. Track applications and outcomes in [`outreach-pipeline.md`](logs/outreach-pipeline.md), and update your plan from evidence.
 
 **Hiring cycles differ.** Student recruiting can begin well before the internship date; experienced roles can open throughout the year. Apply when eligible rather than waiting for every syllabus topic to be complete.
 
 ## Related reading
 
-- [Start here: repository README](README.md)
+- [Start here: repository README](../README.md)
 - [12-month study sequence](ROADMAP.md)
-- [Detailed mathematics syllabus](syllabus/03-quant-math.md)
-- [Detailed programming and systems syllabi](syllabus/01-cpp-low-latency.md) and [computer systems syllabus](syllabus/07-computer-systems.md)
-- [Market and trading syllabus](syllabus/06-market-microstructure.md)
+- [Detailed mathematics syllabus](../syllabus/03-quant-math.md)
+- [Detailed programming and systems syllabi](../syllabus/01-cpp-low-latency.md) and [computer systems syllabus](../syllabus/07-computer-systems.md)
+- [Market and trading syllabus](../syllabus/06-market-microstructure.md)

@@ -23,7 +23,7 @@ flowchart TD
 ## Stage 0 - Orientation and diagnostic (about 1-2 weeks)
 
 ### Do
-- Read [the repository introduction](README.md) and [career guide](CAREERS.md).
+- Read [the repository introduction](../README.md) and [career guide](CAREERS.md).
 - Select one primary target track and, if useful, one adjacent track.
 - Review algebra, functions, logarithms, basic programming, and probability.
 - Solve a few timed DSA problems; write a small Python script; write a small C++ program if targeting systems.
@@ -38,9 +38,9 @@ flowchart TD
 
 Study in parallel, with more hours assigned to weak areas:
 
-1. **Mathematics:** algebra/calculus prerequisites, probability, introductory statistics, and linear algebra. Use [the mathematics syllabus](syllabus/03-quant-math.md).
-2. **Programming:** Python for problem solving and data; C++ fundamentals for systems-oriented roles. Use [Python](syllabus/04-python-quant.md) and/or [C++](syllabus/01-cpp-low-latency.md).
-3. **DSA:** arrays, strings, hash tables, sorting, searching, trees, graphs, and complexity. Use [the DSA syllabus](syllabus/02-dsa-zero-ai.md).
+1. **Mathematics:** algebra/calculus prerequisites, probability, introductory statistics, and linear algebra. Use [the mathematics syllabus](../syllabus/03-quant-math.md).
+2. **Programming:** Python for problem solving and data; C++ fundamentals for systems-oriented roles. Use [Python](../syllabus/04-python-quant.md) and/or [C++](../syllabus/01-cpp-low-latency.md).
+3. **DSA:** arrays, strings, hash tables, sorting, searching, trees, graphs, and complexity. Use [the DSA syllabus](../syllabus/02-dsa-zero-ai.md).
 4. **Practice habits:** tests, version control, written explanations, and spaced repetition.
 
 ### Exit evidence
@@ -53,7 +53,7 @@ Study in parallel, with more hours assigned to weak areas:
 - **Research / ML:** data cleaning, SQL, regression, time series, experimental design, validation, and Python tooling.
 - **Quant developer:** modern C++, Linux, memory layout, operating systems, networking, and performance measurement.
 - **Backend / infrastructure:** relational modeling, transactions, APIs, reliability, observability, and distributed systems.
-- **All tracks:** learn market instruments and basic order-book mechanics; study [systems](syllabus/07-computer-systems.md), [backend](syllabus/05-backend-storage.md), and [markets](syllabus/06-market-microstructure.md) to the depth your target requires.
+- **All tracks:** learn market instruments and basic order-book mechanics; study [systems](../syllabus/07-computer-systems.md), [backend](../syllabus/05-backend-storage.md), and [markets](../syllabus/06-market-microstructure.md) to the depth your target requires.
 
 ### Exit evidence
 - Reproducible exercises that test a concept rather than just demonstrate syntax.
@@ -66,9 +66,9 @@ Choose one primary outcome. Keep the first deliverable narrow and complete.
 
 | Track | First serious deliverable | Specification |
 |---|---|---|
-| Quant development / low latency | Correct single-threaded limit order book with replay, tests, and measured latency | [Project 1](projects/01-cpp-limit-order-book/README.md) |
-| Quant research / systematic trading | Event-driven backtest with no look-ahead, costs, validation, baselines, and failure analysis | [Project 2](projects/02-realistic-backtester/README.md) |
-| Quant / market-data infrastructure | Harden one existing data or service component with tests, operational notes, and before/after measurements | [Project 3](projects/03-harden-existing/README.md) |
+| Quant development / low latency | Correct single-threaded limit order book with replay, tests, and measured latency | [Project 1](../projects/01-cpp-limit-order-book/README.md) |
+| Quant research / systematic trading | Event-driven backtest with no look-ahead, costs, validation, baselines, and failure analysis | [Project 2](../projects/02-realistic-backtester/README.md) |
+| Quant / market-data infrastructure | Harden one existing data or service component with tests, operational notes, and before/after measurements | [Project 3](../projects/03-harden-existing/README.md) |
 | Bank quant / strats | Pricing and risk library with independently checked cases, numerical tests, and documented assumptions | Build as a separate, scoped project |
 | FinTech backend | Ledger/payment service with atomic transactions, idempotency, reconciliation, tests, and monitoring | Build as a separate, scoped project |
 
@@ -114,13 +114,15 @@ Adjust the hours to your life. A smaller consistent routine is better than a sch
 
 | Folder or file | Purpose |
 |---|---|
-| [README.md](README.md) | Introduction and curriculum navigation |
+| [Main README](../README.md) | Introduction and curriculum navigation |
 | [CAREERS.md](CAREERS.md) | Role descriptions, skills, and example employers |
-| [syllabus/](syllabus/) | Detailed courses, resources, exercises, and evidence |
+| [syllabus/](../syllabus/) | Detailed courses, resources, exercises, and evidence |
 | [drills/](drills/) | Blank-file C++, DSA, and Python practice |
-| [projects/](projects/) | Project specifications and implementation areas |
+| [LeetCode/](../LeetCode/) | Numbered LeetCode notes and solution-code mirror |
+| [projects/](../projects/) | Project specifications and implementation areas |
 | [logs/](logs/) | Mistake tracking, measurements, outreach, and reviews |
 | [assets/](assets/) | Original diagrams for the documentation |
+| [`..`](../) | Supplemental guides, drills, logs, assets, and tools |
 
 ## Resource policy
 

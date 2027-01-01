@@ -24,7 +24,7 @@ Know basic programming and data structures; quant developers should complete the
 - RAM, virtual memory, page tables, TLBs, page faults, huge pages, and NUMA awareness.
 - Storage hierarchy: registers → caches → RAM → SSD/network storage; understand that latency varies greatly by platform.
 
-**Practice:** compare sequential and random memory access; measure data sizes that fit in different working sets; record machine, OS, compiler, and method in [`../logs/latency-numbers.md`](../logs/latency-numbers.md). Do not memorize textbook latencies as promises.
+**Practice:** compare sequential and random memory access; measure data sizes that fit in different working sets; record machine, OS, compiler, and method in [`latency-numbers.md`](../supporting-materials/logs/latency-numbers.md). Do not memorize textbook latencies as promises.
 
 ## 2. Operating systems and Linux
 

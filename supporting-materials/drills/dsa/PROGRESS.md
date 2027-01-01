@@ -2,7 +2,7 @@
 
 Track learning quality and review dates, not only the number of accepted submissions. Use a short title and the judge link; do not paste a full problem statement.
 
-The [green bar in the main roadmap](../../README.md#my-leetcode-progress) tracks unique numbered Markdown problem files in my [LeetCode practice repository](https://github.com/Siddhantaternos/LeetCode), toward a goal of 100. It is a file count, not a verified count of accepted submissions; use this tracker to record independent reasoning and spaced re-solves.
+The [green bar in the main roadmap](../../../README.md#my-leetcode-progress) tracks unique numbered Markdown problem files in my [LeetCode practice repository](https://github.com/Siddhantaternos/LeetCode), toward a goal of 100. It is a file count, not a verified count of accepted submissions; use this tracker to record independent reasoning and spaced re-solves.
 
 ## Status key
 

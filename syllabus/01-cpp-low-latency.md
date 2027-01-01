@@ -13,7 +13,7 @@ Do not treat every C++ feature or advanced performance technique as a hiring pre
 
 ## Prerequisites and sequence
 
-Know basic programming ideas (variables, conditions, loops, and functions); use [DSA Foundations](../drills/dsa/FOUNDATIONS.md) if needed. Within this course, learn language fundamentals and ownership first, then the standard library and tests, then memory/performance, and concurrency last.
+Know basic programming ideas (variables, conditions, loops, and functions); use [DSA Foundations](../supporting-materials/drills/dsa/FOUNDATIONS.md) if needed. Within this course, learn language fundamentals and ownership first, then the standard library and tests, then memory/performance, and concurrency last.
 
 ## Toolchain and workflow
 
@@ -74,4 +74,4 @@ Suggested development build flags: `-Wall -Wextra -Wpedantic`; use AddressSaniti
 - Can state benchmark conditions and distinguish observed results from general claims.
 - For C++ systems roles, can choose appropriate STL structures and explain their complexity and invalidation behavior.
 
-Practice checklist: [`../drills/cpp/README.md`](../drills/cpp/README.md). Machine details and measurements: [`../logs/latency-numbers.md`](../logs/latency-numbers.md).
+Practice checklist: [`README.md`](../supporting-materials/drills/cpp/README.md). Machine details and measurements: [`latency-numbers.md`](../supporting-materials/logs/latency-numbers.md).
