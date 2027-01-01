@@ -1,22 +1,83 @@
-# B. Zero-AI Data Structures & Algorithms
+# Data Structures, Algorithms, and Interview Patterns
 
-Language: C++ (primary for systems / Quant Dev) or Python.
+DSA supports technical interviews and reliable engineering. Learn to choose a data structure from the workload, prove why an algorithm works, and explain its time and space costs. The goal is understanding and transfer—not a leaderboard count.
 
-## Protocol
-1. Read carefully. 2. 10-minute solo struggle. 3. Brute force + complexity. 4. Optimise from a blank file. 5. Log time and exact mistake. 6. Re-solve at **D+3** and **D+14**.
+## Foundations
 
-## Pattern order
-| Order | Pattern | Target | Done |
-|:-:|:--|:-:|:-:|
-| 1 | Arrays + Hashing | 10 | 0 |
-| 2 | Two Pointers | 8 | 0 |
-| 3 | Sliding Window | 8 | 0 |
-| 4 | Binary Search | 8 | 0 |
-| 5 | Stack / Monotonic Stack | 6 | 0 |
-| 6 | Trees / BST | 10 | 0 |
-| 7 | Heap / Priority Queue | 6 | 0 |
-| 8 | Graphs (BFS, DFS, Dijkstra) | 10 | 0 |
-| 9 | Dynamic Programming (1D, 2D) | 12 | 0 |
+- Big-O, Big-Theta, and Big-Omega; worst, average, and amortized analysis.
+- Correctness: invariants, induction, preconditions/postconditions, and termination.
+- Recursion, iteration, and call-stack behavior.
+- Space complexity, memory constraints, and input-size estimation.
+- Testing: empty, singleton, duplicate, sorted, reverse-sorted, extreme, and malformed input.
 
-Sources: [NeetCode](https://neetcode.io/roadmap) · [CSES](https://cses.fi/problemset/)
-Log: [`../logs/dsa-mistake-log.md`](../logs/dsa-mistake-log.md)
+## Pattern syllabus
+
+| Order | Pattern | Core ideas and representative problems |
+|---:|---|---|
+| 1 | Arrays, strings, and hashing | Frequency maps, prefix sums, sorting, grouping, deduplication, anagrams, subarray sums |
+| 2 | Two pointers | Sorted inputs, opposing pointers, partitioning, in-place removal, pair/triplet sums |
+| 3 | Sliding window | Fixed and variable windows, monotonic constraints, frequency tracking |
+| 4 | Binary search | Lower/upper bound, search on answer, monotone predicates, overflow-safe midpoints |
+| 5 | Stacks and queues | Parentheses, expression parsing, monotonic stack, next-greater element, deque |
+| 6 | Linked lists | Reversal, cycle detection, merge, pointer invariants; understand when arrays are preferable |
+| 7 | Trees and BSTs | Traversal, recursion, BFS, depth/height, validation, lowest common ancestor, serialization |
+| 8 | Heaps and priority queues | Top-k, k-way merge, scheduling, streaming median, event simulation |
+| 9 | Graphs | Representations, BFS/DFS, connected components, topological sort, shortest paths, union-find, spanning trees |
+| 10 | Backtracking | Subsets, permutations, combinations, constraint pruning, state restoration |
+| 11 | Greedy algorithms | Exchange arguments, interval scheduling, sorting by invariant, counterexample testing |
+| 12 | Dynamic programming | State definition, recurrence, base cases, evaluation order, memoization, 1D/2D/knapsack/subsequence |
+| 13 | Advanced structures (optional) | Tries, Fenwick/segment trees, LRU cache, disjoint set union, order-statistic concepts |
+
+## Role-specific emphasis
+
+- **Quant developer:** implement and analyze standard structures; know maps, heaps, queues, graphs, memory costs, and practical C++ STL behavior.
+- **Quant researcher / ML:** DSA fundamentals plus array/vectorized data operations, sorting, search, numerical computation, and basic graph concepts.
+- **Quant trader:** timed reasoning, expected-value problems, combinatorics, and simple algorithmic thinking; coding expectations vary by firm.
+- **Backend engineering:** graphs, trees, hashing, heaps, complexity, concurrency-aware designs, and API/data-model trade-offs.
+
+## Practice protocol
+
+1. Restate the input, output, constraints, and edge cases.
+2. Spend 10-20 minutes forming an approach before looking for hints.
+3. Write a brute-force solution and analyze it.
+4. Identify the bottleneck; choose a structure or invariant that improves it.
+5. Implement from a blank file, then test edge cases.
+6. Explain correctness and complexity out loud.
+7. Record time, approach, and exact error in [`../logs/dsa-mistake-log.md`](../logs/dsa-mistake-log.md).
+8. Re-solve difficult or hinted problems after roughly 3 and 14 days.
+
+Using an editorial after a serious attempt is a learning tool. Close it before re-implementing; do not count a copied solution as independent mastery.
+
+## Practice targets
+
+A useful first pass is 80-120 carefully reviewed problems across the patterns, adjusted for prior experience. Quality matters more than the total.
+
+| Pattern | Suggested first-pass range |
+|---|---:|
+| Arrays / hashing | 10-15 |
+| Two pointers / sliding window | 10-15 combined |
+| Binary search | 6-10 |
+| Stack / queue | 6-10 |
+| Trees / heaps | 12-18 combined |
+| Graphs | 10-15 |
+| Greedy / backtracking | 6-10 combined |
+| Dynamic programming | 10-15 |
+
+Do not move on just because you reached a number. For each pattern, be able to identify it in a new problem and explain why it applies.
+
+## Videos and practice resources
+
+- [MIT 6.006 Introduction to Algorithms, Spring 2020 - video playlist](https://www.youtube.com/playlist?list=PLUl4u3cNGP63EdVPNLG3ToM6LaEUuStEY)
+- [MIT 6.006 course materials, lecture notes, and assignments](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/)
+- [NeetCode Roadmap](https://neetcode.io/roadmap) - curated pattern practice.
+- [CSES Problem Set](https://cses.fi/problemset/) - structured implementation practice.
+- [VisuAlgo](https://visualgo.net/en) - visualizations; use them to check intuition, then implement yourself.
+
+## Completion evidence
+
+- Implement representative patterns without copied code.
+- Explain correctness and complexity.
+- Have tests for edge cases and a mistake log with successful re-solves.
+- Be able to compare two reasonable approaches and their trade-offs.
+
+Practice files belong under [`../drills/dsa/`](../drills/dsa/).

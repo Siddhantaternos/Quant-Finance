@@ -1,12 +1,83 @@
-# C. Quant Mathematics & Mental Speed
+# Quantitative Mathematics
 
-**Rule:** derive everything on paper first. Use Python / NumPy only to verify simulations.
+Mathematics is common to quantitative roles, but depth differs. Researchers and bank strats usually need more statistical and mathematical depth; traders need fluent probability and decisions under uncertainty; engineers need enough numerical and statistical literacy to implement, test, and measure correctly.
 
-| Track | Core topics | Resources | Cadence |
-|:--|:--|:--|:--|
-| Probability | Counting, combinatorics, conditional probability, Bayes, expectation, variance, standard distributions, martingales | Harvard Stat 110 · *Fifty Challenging Problems in Probability* · Green Book (*A Practical Guide to Quantitative Finance Interviews*) | 5 problems/day + 2 timed 30-min sets/week |
-| Statistics | Estimation, hypothesis testing, regression, bias-variance, basic time series | Textbook + closed-book derivations | 3 derivations/week (1 from memory) |
-| Linear algebra | Vectors, matrices, eigenvalues / eigenvectors, SVD, PCA, least squares | MIT 18.06 (Strang) problem sets | 2 problem sets/week |
-| Mental math | Fast arithmetic, approximations, expected value, odds, Kelly sizing | Timed drills | 10 min/day |
+## Prerequisites
 
-Log: [`../logs/math-error-log.md`](../logs/math-error-log.md)
+Before advanced topics, be comfortable with:
+- Fractions, ratios, percentages, exponents, logarithms, and scientific notation.
+- Functions, graphs, equations, inequalities, and summation notation.
+- Basic trigonometry and complex numbers when needed.
+- Algebraic manipulation without relying on a calculator for every step.
+
+**Practice:** estimate values, rearrange equations, check units, and explain each step. Record recurring errors in [`../logs/math-error-log.md`](../logs/math-error-log.md).
+
+## Course sequence
+
+| Unit | Topics to master | Practice and completion evidence | Priority |
+|---|---|---|---|
+| 1. Calculus | Limits and continuity; derivatives and chain/product rules; Taylor approximation; optimization; integrals; partial derivatives; gradients and Hessians. | Differentiate and integrate by hand; solve constrained/unconstrained toy optimizations; explain a Taylor approximation and its error. | All tracks; more depth for strats/research |
+| 2. Linear algebra | Vectors and subspaces; matrix operations; rank and null spaces; linear systems; orthogonality and projections; eigenvalues/eigenvectors; positive-definite matrices; least squares; SVD and PCA. | Solve linear systems; derive least squares; implement PCA on a small dataset and explain limitations. | All tracks; deep for research/ML |
+| 3. Probability | Counting; conditional probability; Bayes; independence; random variables; expectation and variance; covariance/correlation; conditional expectation; common distributions; sums and transformations; LLN and CLT; concentration basics; Markov chains. | Solve problems on paper; simulate selected results in Python only after deriving them; distinguish intuition from proof. | Essential for all tracks |
+| 4. Statistics | Sampling; estimators and bias; standard errors; confidence intervals; hypothesis tests and p-values; likelihood; regression; regularization; bootstrap; multiple testing; Bayesian basics. | Analyze synthetic data; estimate uncertainty; explain assumptions; show how repeated testing creates false discoveries. | Essential for research and risk |
+| 5. Optimization | Convexity; constraints; Lagrange multipliers; gradient methods; regularization; numerical conditioning; basic portfolio optimization. | Implement gradient descent on a known objective; inspect convergence and sensitivity to scaling. | Research/ML, portfolio and strats |
+| 6. Time series and econometrics | Stationarity; autocorrelation; trend/seasonality; AR/MA/ARIMA concepts; volatility clustering; cross-validation over time; regime changes; cointegration concepts. | Use chronological splits; compare a simple baseline to a fitted model; explain why random shuffling may leak future information. | Research / systematic trading |
+| 7. Numerical methods | Floating-point representation; rounding error; conditioning; root finding; interpolation; numerical integration; Monte Carlo; variance reduction; finite differences. | Compare numerical approximations to known answers; test convergence and numerical stability. | Strats, research, quant dev |
+| 8. Stochastic processes (advanced) | Brownian motion intuition; martingales; Ito's lemma; stochastic differential equations; risk-neutral pricing concepts. | Derive simple results with guidance; implement a toy path simulation and validate distributional properties. | Advanced derivatives / quant research |
+
+## Probability interview toolkit
+
+For each problem, identify the sample space and assumptions before calculating.
+
+- Counting: permutations, combinations, inclusion-exclusion, and symmetry.
+- Conditional probability: trees, Bayes' rule, and changing information.
+- Expectation: indicator variables, linearity, conditioning, and tail sums.
+- Variance/covariance: dependence, correlation limits, and decomposition.
+- Sequential decisions: stopping rules, repeated bets, and optional stopping caveats.
+- Games and markets: expected value, adverse outcomes, risk of ruin, and position sizing.
+
+Do not memorize a formula without knowing its assumptions. For example, a sample average's standard error depends on sampling assumptions and dependence structure.
+
+## Video lectures and course resources
+
+### Core mathematics
+
+| Study goal | Video course / title | Course material |
+|---|---|---|
+| Probability | [Harvard STAT 110: Introduction to Probability - full lecture playlist](https://www.youtube.com/playlist?list=PL2SOU6wwxB0uwwH80KTQ6ht66KWxbzTIo) | [Harvard STAT 110 course site](https://stat110.hsites.harvard.edu/) |
+| Linear algebra | [MIT 18.06SC Linear Algebra, Fall 2011 - full course playlist](https://www.youtube.com/playlist?list=PL221E2BBF13BECF6C) | [MIT OpenCourseWare 18.06SC](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/) |
+| Calculus | [MIT OpenCourseWare Single Variable Calculus - lecture videos](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/) | Use the course notes and problem sets alongside the videos. |
+| Statistics intuition | [StatQuest: Statistics Fundamentals - YouTube search](https://www.youtube.com/results?search_query=StatQuest+Statistics+Fundamentals) | Treat videos as intuition; verify with exercises and a statistics text. |
+| Optimization | [MIT OpenCourseWare optimization course materials](https://ocw.mit.edu/search/?q=optimization) | Select the level matching your calculus and linear algebra. |
+
+### Finance mathematics (after probability and calculus)
+
+- Start with derivatives, payoffs, discounting, forwards, futures, and options in [`06-market-microstructure.md`](06-market-microstructure.md).
+- Use [MIT OpenCourseWare finance courses](https://ocw.mit.edu/search/?q=finance) and a reputable textbook for full derivations.
+- Search for a lecture by its specific subject, such as **Black-Scholes Model and the Greeks**, rather than accepting an unexplained formula. Compare assumptions, boundary conditions, and numerical results.
+
+## Applied exercises
+
+1. Derive expected value and variance for a simple discrete random variable, then simulate it.
+2. Derive the least-squares solution and compare it to a numerical library result on a small dataset.
+3. Construct confidence intervals and explain what repeated sampling means.
+4. Fit a simple time-series baseline using a chronological split and compare it with a deliberately shuffled split to see how leakage misleads.
+5. Approximate an option price with Monte Carlo; measure error as paths increase and document standard error.
+6. Compare portfolio weights under different covariance estimates; explain how estimation error changes the answer.
+
+## Study method
+
+- Solve by hand first; use Python/NumPy as a check, not a substitute for reasoning.
+- State assumptions, units, and edge cases.
+- Keep a derivation notebook and re-derive key results from a blank page.
+- Review errors after roughly 3 and 14 days.
+- Log recurring issues in [`../logs/math-error-log.md`](../logs/math-error-log.md).
+
+## Further reading
+
+- *Introduction to Probability* - Blitzstein and Hwang (paired with STAT 110).
+- *Introduction to Linear Algebra* - Gilbert Strang (paired with MIT 18.06).
+- *All of Statistics* - Larry Wasserman (statistics reference).
+- *A Practical Guide to Quantitative Finance Interviews* - Xinfeng Zhou (interview practice; not a substitute for foundations).
+
+These titles are recommendations, not required purchases. Use library or openly available course materials where possible.

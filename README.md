@@ -1,229 +1,146 @@
-# Quant Finance & Quant Systems: a practical 2027 career guide
+<p align="center">
+  <img src="assets/quant-finance-roadmap.svg" alt="Quant Finance Learning Roadmap" width="100%" />
+</p>
 
-> A public, evolving study plan for learning quantitative finance and preparing for quantitative research, trading, engineering, and financial-technology roles. It combines fundamentals, deliberate practice, portfolio projects, and a realistic job-search process.
+<p align="center">
+  <a href="syllabus/03-quant-math.md"><img src="https://img.shields.io/badge/Mathematics-Probability_%26_Stats-276678?style=for-the-badge&logo=matplotlib&logoColor=white" alt="Mathematics"/></a>
+  <a href="syllabus/01-cpp-low-latency.md"><img src="https://img.shields.io/badge/C%2B%2B-Modern_%26_Low--Latency-2B6CB0?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/></a>
+  <a href="syllabus/04-python-quant.md"><img src="https://img.shields.io/badge/Python-Data_%26_Quant-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/></a>
+  <a href="syllabus/05-backend-storage.md"><img src="https://img.shields.io/badge/Backend-SQL_%26_Distributed-2E86AB?style=for-the-badge&logo=postgresql&logoColor=white" alt="Backend"/></a>
+  <a href="syllabus/02-dsa-zero-ai.md"><img src="https://img.shields.io/badge/DSA-Zero--AI_Blank--File-4CAF50?style=for-the-badge&logo=leetcode&logoColor=white" alt="DSA"/></a>
+  <a href="syllabus/06-market-microstructure.md"><img src="https://img.shields.io/badge/Markets-Trading_%26_Microstructure-FF6B35?style=for-the-badge&logo=tradingview&logoColor=white" alt="Markets"/></a>
+  <a href="syllabus/07-computer-systems.md"><img src="https://img.shields.io/badge/Systems-Linux_%26_Hardware-6B7280?style=for-the-badge&logo=linux&logoColor=white" alt="Systems"/></a>
+</p>
 
-**Start date:** 1 January 2027 · **Plan horizon:** 12 months, adjustable · **Progress:** update the checklists and logs as work is completed.
+<p align="center">
+  <a href="LICENSE-MIT"><img src="https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square" alt="License: MIT"/></a>
+  <a href="CAREERS.md"><img src="https://img.shields.io/badge/Careers-Roles_%26_Skills-153B50?style=flat-square" alt="Careers"/></a>
+</p>
 
-> **Scope note:** This is a learning roadmap, not a promise of employment or a list of confirmed vacancies. Role names, hiring locations, eligibility, and required skills vary by team and change frequently. The company section describes recurring role families; check the linked career sites for current openings and exact requirements. This is not financial, investment, or legal advice.
+---
+
+<h1 align="center">Quant Finance: From Foundations to Career</h1>
+
+<p align="center">
+  <b>A university-style, self-study curriculum for aspiring quantitative finance professionals.</b><br>
+  Organised as a detailed syllabus covering mathematics, programming, systems, data structures, markets, and trading — with video resources, practice targets, and project specifications.
+</p>
+
+---
+
+## Introduction
+
+Quantitative finance sits at the intersection of mathematics, computer science, and financial markets. It is the discipline of using rigorous quantitative methods to understand markets, price instruments, manage risk, and execute trading strategies. Whether your goal is to become a **quant researcher**, **quant trader**, **quant developer**, or **financial engineer**, the foundations are the same: strong mathematics, disciplined programming, and deep market literacy.
+
+This repository is a **structured roadmap**, not a random collection of links. It is organised like a university curriculum:
+
+1. **Read this README** for the introduction and overall roadmap.
+2. **Choose your track** based on your target role using [role descriptions and skill profiles](CAREERS.md#1-role-guide).
+3. **Follow the [syllabus directory](syllabus/README.md)** for the recommended subject order and track-specific subsets. Each course page includes topics, resources, practice, and completion evidence.
+4. **Build projects** from the `projects/` folder to turn study into evidence.
+5. **Track your progress** using the logs in `logs/`.
+
+> **Important disclaimer:** Quant finance is not one job, and no single learner needs every topic in this repository. Mathematics, programming, and careful reasoning are common foundations; deeper specialisation depends on the role. This guide is educational, not a promise of employment or financial advice. Hiring requirements vary by firm, location, and year.
+
+---
+
+## Curriculum Roadmap
+
+```mermaid
+flowchart LR
+    A[Foundations<br/>Math + Programming] --> B[Core Tools<br/>DSA + Data + Systems]
+    B --> C[Markets<br/>Instruments + Microstructure]
+    C --> D[Choose a Track<br/>Research / Trading / Engineering]
+    D --> E[Build & Test<br/>Projects + Interview Practice]
+    E --> F[Apply & Improve<br/>Evidence-Led Job Search]
+```
+
+### Study Sequence
+
+| Phase | Focus | Syllabi | Primary Outcome |
+|:------|:------|:--------|:----------------|
+| **Phase 1** | Foundations | Mathematics → Python fundamentals | Can derive core probability/statistics and write small, tested programs |
+| **Phase 2** | Core Tools | DSA → C++ (systems track) → Systems / Backend | Can analyze algorithms and understand the machine and data beneath software |
+| **Phase 3** | Markets | Market Microstructure → Trading Study | Can explain order books, execution costs, and risk |
+| **Phase 4** | Specialisation | Choose a track from CAREERS.md | Deep expertise in one role family |
+| **Phase 5** | Evidence | Projects + logs + outreach | Portfolio of tested, documented work |
 
 ## Start here
 
-1. **Understand the field:** read [What is quantitative finance?](#what-is-quantitative-finance).
-2. **Choose a direction:** compare the [role guide](#roles-responsibilities-and-skills) and [career tracks](#choose-a-primary-track).
-3. **Make a plan:** follow the [12-month roadmap](#a-practical-12-month-roadmap-for-2027), adjusting it to your current skills and available time.
-4. **Build evidence:** pick one [portfolio project](#projects-in-this-repository) and use the repository's [syllabus, drills, and logs](#repository-guide).
+1. Read the [career guide](CAREERS.md) to understand role families and decide which work interests you.
+2. Follow the [12-month roadmap](ROADMAP.md) for a suggested sequence, milestones, and weekly review.
+3. Use the detailed syllabi below. Do not try to study every advanced section at once; start with the shared core, then specialize.
+4. Build one project from the [project specifications](#projects-that-turn-study-into-evidence), document how you tested it, and track mistakes in the logs.
 
-### On this page
+### Curriculum at a glance
 
-- [Quant finance in brief](#what-is-quantitative-finance)
-- [Roles and skills](#roles-responsibilities-and-skills)
-- [Choose a career track](#choose-a-primary-track)
-- [Companies and role families](#companies-and-recurring-role-families)
-- [12-month roadmap](#a-practical-12-month-roadmap-for-2027)
-- [Skills checklist](#skills-checklist-what-to-master-and-how-to-prove-it)
-- [Weekly routine](#sustainable-weekly-routine)
-- [Projects](#projects-in-this-repository)
-- [Repository map](#repository-guide)
-- [Community and sources](#progress-and-community)
-
-## What is quantitative finance?
-
-Quantitative finance applies mathematics, statistics, computing, and economic reasoning to financial problems. Depending on the team, that can mean estimating asset prices and risk, researching signals, making trading decisions, executing orders, or building the data and software systems that support those activities.
-
-It is a broad field, not a single job. A quantitative researcher may study data and test hypotheses; a trader may make decisions under uncertainty; a software engineer may build reliable, fast trading infrastructure; and a bank quantitative strategist may implement and validate pricing or risk models. Many jobs combine these responsibilities, but their interview processes and day-to-day work can differ substantially.
-
-### Common areas
-
-- **Systematic investing and research:** formulate hypotheses, analyze data, estimate risk, and test whether a strategy is robust out of sample.
-- **Market making and proprietary trading:** quote prices, manage inventory and risk, and compete to execute trades across instruments and venues.
-- **Electronic execution:** design algorithms and infrastructure that route and execute orders while managing cost and market impact.
-- **Bank quantitative finance:** price and hedge financial products, measure risk, and develop models and tools used by trading, risk, and treasury teams.
-- **Financial technology:** build payments, brokerage, market-data, portfolio, and risk platforms; many such roles are software engineering rather than “quant” roles.
-
-## Roles, responsibilities, and skills
-
-The table describes representative work and preparation—not universal job specifications. The required depth depends on seniority, asset class, firm, geography, and whether a role is research-, trading-, or engineering-led.
-
-| Role | What the work usually involves | Skills to build |
+| Study area | Detailed syllabus | Main outcome |
 |---|---|---|
-| **Quantitative researcher** | Investigate market behavior; form and test hypotheses; build signals or pricing/risk models; evaluate whether results survive costs, changing regimes, and out-of-sample data. | Probability and statistics; linear algebra; optimization; econometrics and time series; Python (NumPy, pandas/Polars, SciPy, scikit-learn/PyTorch as relevant); data cleaning; experimental design; leakage-aware validation; clear research writing. Some research-heavy positions prefer or require advanced study in a quantitative field. |
-| **Quantitative trader / market maker** | Make pricing and trading decisions, manage inventory and exposure, respond to market conditions, and work with researchers and engineers to improve a strategy. | Probability, expected value, conditional reasoning, fast arithmetic, decision-making under uncertainty, options and market mechanics for the relevant desk, risk discipline, communication, and often Python or another programming language. Interview styles vary: some emphasize puzzles and live reasoning, others market knowledge or coding. |
-| **Quantitative developer / trading software engineer** | Turn research and trading requirements into tested software: pricing libraries, market-data processing, order gateways, simulations, analytics, or production tools. | Modern C++ or Python (depending on team); algorithms and data structures; Linux; debugging and testing; API and data design; concurrency where relevant; networking; databases; performance measurement; code review and communication. |
-| **Low-latency / performance engineer** | Reduce and stabilize the time taken to process market data or orders; investigate tail latency and throughput across the application, operating system, network, and hardware. | C++ and Linux; CPU/cache/memory behavior; profiling and benchmarking; concurrency and memory models; networking and packet processing; careful measurement and statistics; system observability. FPGA/Verilog, kernel bypass, or specialized NIC experience may be useful for particular jobs, not universal prerequisites. |
-| **Quantitative strategist (bank “strats”)** | Work with trading and risk teams to develop, implement, test, and explain pricing, hedging, or risk models and supporting analytics. | Probability; calculus and linear algebra; numerical methods; derivatives and market conventions; C++/Python; software quality; model testing, validation, and documentation. Product-specific knowledge and degree expectations differ by desk. |
-| **Quantitative machine-learning / research engineer** | Develop data, feature, model, and evaluation workflows that help research teams run experiments and deploy appropriate models. | Strong Python; statistics and machine learning; data engineering; SQL; reproducible experiments; distributed computing or GPUs when needed; software testing and productionization. ML is not a substitute for sound baselines, leakage control, or domain reasoning. |
-| **Trading / market-data infrastructure engineer** | Build dependable market-data, execution, storage, and monitoring systems used by trading and research teams. | C++/Java/Python/Go according to the team; Linux; networking; databases and streaming; distributed systems; fault tolerance; observability; testing; security and operational ownership. |
-| **Quantitative risk / model validation analyst or developer** | Independently assess model assumptions, implementation, limitations, and risk measures; build analyses and controls for model or portfolio risk. | Probability and statistics; numerical methods; Python/SQL; derivatives or portfolio risk as relevant; independent testing; documentation; careful communication. Role titles and independence requirements vary across banks and regulators. |
-| **FinTech / payments backend engineer** | Build APIs and services for money movement, ledgers, merchant or brokerage products, reconciliation, and customer-facing financial workflows. | Strong software engineering; one production language; SQL and data modeling; transactions and idempotency; distributed systems; APIs; testing; security; observability; reliable incident response. Quantitative finance may be optional. |
+| Mathematics | [Quantitative mathematics](syllabus/03-quant-math.md) | Reason about uncertainty, data, models, and numerical methods. |
+| Python | [Python for data and quantitative research](syllabus/04-python-quant.md) | Build reproducible analysis and research workflows. |
+| Algorithms | [Data structures, algorithms, and interview patterns](syllabus/02-dsa-zero-ai.md) | Select and implement appropriate algorithms; explain correctness and complexity. |
+| Modern C++ | [C++ and performance engineering](syllabus/01-cpp-low-latency.md) | Write safe, testable C++; understand what makes code fast or slow. |
+| Machines and operating systems | [Computer systems and hardware](syllabus/07-computer-systems.md) | Understand the machine beneath the code, from CPU caches to networks. |
+| Databases and backend | [Storage, SQL, networking, and services](syllabus/05-backend-storage.md) | Store and move financial data reliably; understand transactions and service design. |
+| Markets and trading | [Instruments, market structure, and risk](syllabus/06-market-microstructure.md) | Explain how orders, execution costs, and risk affect a trading idea. |
 
-### Choose a primary track
+For the recommended sequence and track-specific study subsets, open the [syllabus directory](syllabus/README.md).
 
-After an initial fundamentals period, choose **one primary track** and at most one adjacent track. Trying to master research, trading, low-latency systems, and general backend engineering at once usually spreads preparation too thin.
+### Pick a starting track
 
-| Track | Prioritize first | A useful proof-of-work project |
+| If you are aiming for… | Begin with | Then emphasize |
 |---|---|---|
-| **Quant developer / low latency** | C++ → DSA → Linux/OS → concurrency/networking → profiling → market mechanics | Tested limit order book, deterministic replay, and reproducible latency benchmarks |
-| **Quant research / ML** | Probability/statistics → Python/data analysis → experimental design → time series/ML → finance domain | Research notebook or package with clean data, baselines, out-of-sample tests, costs, and limitations |
-| **Quant trader** | Probability/expected value → mental arithmetic → market and options mechanics → decision process → enough coding to analyze data | Small, transparent market-making or execution simulator with inventory/risk analysis |
-| **Bank quant / strats** | Calculus/linear algebra/probability → derivatives → numerical methods → C++/Python → testing/model validation | Pricing and risk library with independent tests, convergence checks, and documented assumptions |
-| **FinTech backend** | DSA → one backend language → SQL/transactions → APIs/distributed systems → testing/operations | Ledger or payments-style service with idempotency, reconciliation, tests, and operational metrics |
+| Quant research / ML | Mathematics → Python → research methods | Statistics, data quality, time series, validation, and clear research writing |
+| Quant trading | Probability → market mechanics → decision practice | Expected value, mental arithmetic, instruments, execution, and risk |
+| Quant development | C++ → DSA → computer systems | Linux, memory, concurrency, networking, testing, and measured performance |
+| Bank quant / strats | Mathematics → Python/C++ → derivatives | Numerical methods, pricing, hedging, model testing, and documentation |
+| Trading or FinTech backend | DSA → one production language → SQL | Transactions, APIs, distributed systems, reliability, and operations |
 
-## Companies and recurring role families
+These are starting points, not rigid boundaries. See [CAREERS.md](CAREERS.md) for role descriptions and example employers.
 
-These are examples of organizations with trading, quantitative, engineering, banking, or financial-technology teams. The role labels below are **role families to search for**, not confirmation of current openings at every office. A company can use a different title for similar work. Follow each link, filter by location and level, and read the actual job description before applying.
+## How to study this guide
 
-### Trading firms and market makers
+For each topic:
 
-| Company | Example roles → skill emphasis |
-|---|---|
-| [Jane Street](https://www.janestreet.com/join-jane-street/) | **Quantitative Trader** → probability, expected value, fast reasoning, communication, markets; **Software Engineer** → programming, algorithms, systems, code quality; **Quantitative Researcher** → statistics, programming, research reasoning. Team and office requirements differ. |
-| [Citadel Securities](https://www.citadelsecurities.com/careers/) | **Quantitative Researcher / Trader** → statistics, data analysis, market intuition, decision-making; **Software Engineer** → C++/Python, DSA, distributed or performance systems; **FPGA / hardware engineer** → digital design, HDL, verification, hardware performance. |
-| [Hudson River Trading (HRT)](https://www.hudsonrivertrading.com/careers/) | **Algorithm Developer / Quant Researcher** → quantitative reasoning, coding, data and experiment design; **Software Engineer** → C++/Python, algorithms, systems; **Hardware / FPGA Engineer** → digital logic, HDL, hardware-aware optimization. Check the listing for the exact team. |
-| [Optiver](https://optiver.com/working-at-optiver/career-opportunities/) | **Trader / Quantitative Researcher** → probability, mental math, statistics, market reasoning; **Software / low-latency engineer** → C++, systems, performance, networking; **Hardware/ASIC engineer** → digital design, verification, hardware implementation. |
-| [IMC Trading](https://www.imc.com/us/careers/) | **Trader / Quantitative Researcher** → probability, statistics, strategy evaluation; **Software Engineer** → modern C++, Python, systems; **Machine-learning / hardware roles** → ML or digital-design depth as specified by the team. |
-| [Tower Research Capital](https://tower-research.com/careers/) | **Quantitative Trader / Researcher** → data analysis, quantitative methods, experiments; **Core Software Engineer** → C++, Linux, distributed/performance systems; **FPGA engineer** → HDL, digital logic, verification. |
-| [Two Sigma](https://www.twosigma.com/careers/) | **Quantitative Researcher** → statistics, scientific research, programming; **Software / Data Engineer** → Python/Java/C++, data platforms, distributed systems; **ML / research engineering** → modeling, evaluation, scalable data and production workflows. |
-| [DRW](https://drw.com/work-at-drw/listings/) | **Trader / Quantitative Researcher** → market reasoning, probability, data analysis; **Software Engineer** → C++/Python, DSA, trading systems; requirements depend on asset class and team. |
-| [Jump Trading](https://www.jumptrading.com/careers/) | **Trader / Researcher** → quantitative analysis, probability, strategy testing; **Software / low-latency engineer** → C++, Linux, networking, performance; hardware-focused roles may require FPGA expertise. |
-| [XTX Markets](https://www.xtxmarkets.com/careers/) | **Quantitative Researcher / Trader** → statistics, programming, market knowledge; **Software Engineer** → production systems, data and performance engineering. Check current role descriptions for specialization. |
+1. **Learn:** use the listed lecture or reading and take concise notes.
+2. **Recall:** close the material and explain the idea from memory.
+3. **Practice:** solve problems or implement a small example without copying a solution.
+4. **Verify:** test edge cases, derive expected results, or compare against a trusted reference.
+5. **Reflect:** write down what failed and schedule a re-solve.
 
-### India-focused trading firms
+Videos are a starting point, not proof of mastery. Pause often, solve the exercises, and keep a record of what you can explain and implement independently. AI tools may help explain or review work after your attempt; follow course, interview, and employer rules.
 
-| Company | Example roles → skill emphasis |
-|---|---|
-| [Graviton Research Capital](https://www.gravitontrading.com/) | **Quantitative Research / Trading** → statistics, programming, market reasoning; **Trading Systems / Software Engineering** → C++/Python, Linux, DSA, performance. Confirm role names and locations on the firm’s current hiring pages. |
-| [AlphaGrep](https://www.alphagrep.com/) | **Quantitative Research / Trading** → data analysis, statistics, programming, strategy evaluation; **Technology / Software Engineering** → programming, systems, production quality. Check current hiring details. |
-| [Quadeye](https://www.quadeye.com/) | **Quantitative Research / Trading** → probability, statistics, coding, market reasoning; **Software / Infrastructure Engineering** → C++/Python, systems and data engineering. Check current hiring details. |
-| [NK Securities Research](https://www.nksecurities.com/) | **Quantitative Research / Trading** → mathematical reasoning, data analysis, programming; **Technology roles** → software and trading-system skills from the specific listing. Verify the current role and office. |
+## Projects that turn study into evidence
 
-### Banks and financial-technology companies
-
-| Company | Example roles → skill emphasis |
-|---|---|
-| [Goldman Sachs](https://www.goldmansachs.com/careers/) | **Strats / Quantitative Strategist** → derivatives, mathematics, numerical methods, C++/Python; **Quantitative Engineering / Software Engineering** → programming, systems, data; **Model Risk / Quant Risk** → statistics, model assessment, documentation. Search by division, level, and location. |
-| [JPMorganChase](https://careers.jpmorgan.com/) | **Quantitative Research / Strats** → probability, derivatives, numerical methods; **Quantitative Developer / Markets Technology** → software engineering, C++/Java/Python, systems; **Model Risk / Risk Analytics** → statistical validation, coding, communication. |
-| [Stripe](https://stripe.com/jobs) | **Backend / Payments Engineer** → APIs, SQL, distributed systems, ledgers, idempotency, reliability; **Data / ML roles** → statistics, Python, data engineering, evaluation. Most roles are engineering or data roles rather than trading quant positions. |
-| [Revolut](https://www.revolut.com/careers/) | **Backend / Payments / Platform Engineer** → production software, APIs, databases, distributed systems; **Data Scientist / Analyst** → statistics, SQL, Python, product or risk analytics. Verify the job’s domain and office. |
-
-### How to use this list
-
-1. Pick a role family before picking a company.
-2. Save 10–15 real job descriptions that match your level and permitted locations.
-3. Make a skill matrix from the repeated requirements; prioritize evidence of those skills over collecting more company names.
-4. Re-check each company’s official careers page before applying. Open roles, location eligibility, interview format, and visa sponsorship can change.
-
-## A practical 12-month roadmap for 2027
-
-This sequence assumes a learner who wants a structured start; it is **not** a guarantee that 12 months is enough for placement. Adjust the pace to your existing math, programming, degree, and available study time. Keep applying to internships or early-career roles as soon as you meet their requirements—some recruiting cycles begin many months ahead.
-
-### Weeks 1–2: baseline and choose a direction
-
-- Choose a primary track from the table above, then identify 10 current job descriptions in that track and note repeated requirements.
-- Take a baseline: solve a few timed DSA problems, write a small Python script, implement a small C++ program if targeting systems, and review probability/algebra fundamentals. Record what you can do unaided.
-- Set up Git, a compiler/interpreter, a test runner, Linux command-line access, and a weekly review habit.
-- Use the daily log and select a sustainable schedule. If you have less time, reduce volume rather than skipping sleep, coursework, or work obligations.
-
-### Months 1–2: build foundations
-
-- **Programming:** Python fundamentals and testing; if targeting quant development, learn modern C++ (RAII, ownership, value semantics, STL, templates, debugging).
-- **DSA:** arrays, hashing, two pointers, sliding windows, binary search, stacks, trees, heaps, graphs, and introductory dynamic programming. Explain complexity and write solutions from a blank file.
-- **Math:** counting, conditional probability, Bayes’ rule, expectation, variance, common distributions, vectors, matrices, derivatives, and basic statistics.
-- **Proof:** complete small scripts and container/algorithm drills. Track mistakes and re-solve them after a delay.
-- **Exit evidence:** a set of independently solved problems, tested small programs, and written explanations of mistakes—not only a problem count.
-
-### Months 3–4: strengthen the track fundamentals
-
-- **All tracks:** deepen probability/statistics, linear algebra, DSA, Git, testing, and written/verbal technical explanations.
-- **Quant development:** Linux processes/threads, memory layout, caches, profiling, concurrency, networking, and C++ performance measurement. Learn synchronization correctness before optimizing.
-- **Research / ML:** NumPy, pandas or Polars, SQL, exploratory data analysis, regression, time-series basics, baselines, train/test design, and leakage-aware validation.
-- **Trading:** expected value, conditional decisions, options basics where relevant, order-book mechanics, inventory, and risk controls; practice explaining a decision and its downside.
-- **Bank quant:** calculus, numerical linear algebra, derivatives conventions, basic pricing, Greeks, and model testing.
-- **Exit evidence:** short reproducible exercises and a one-page explanation of what each result does—and does not—show.
-
-### Months 5–7: build the first serious project
-
-Choose **one** flagship aligned with the role:
-
-- **Systems:** implement a deterministic, single-threaded limit order book with price-time priority, order cancellation, replayable input, unit tests, and documented benchmark methodology. Add a simple inventory-aware quoting simulation only after matching behavior is correct.
-- **Research:** create a research pipeline with a documented data source, reproducible cleaning, simple baselines, chronological or walk-forward validation, transaction-cost assumptions, and an honest failure analysis.
-- **Bank quant:** implement a basic instrument pricer and risk calculations with independently computed test cases, numerical convergence checks, and explicit assumptions.
-- **FinTech backend:** build a small ledger/payment-style service with transactional updates, idempotent requests, reconciliation, tests, and basic monitoring.
-
-Keep scope small enough to finish. Publish the code, tests, instructions, and limitations. Do not claim a simulated result predicts live profit.
-
-### Months 8–9: validate, profile, and explain
-
-- Add edge-case tests, deterministic runs, documentation, and reproducible setup instructions.
-- Measure before optimizing. For performance claims, document hardware, compiler/runtime, input, warm-up, repetitions, and percentiles.
-- For any strategy analysis, include fees, spread/slippage assumptions, chronological validation, benchmark comparisons, drawdowns, and failure cases.
-- Ask a peer to review the design; fix issues and record what changed.
-- Start the second project only if the first is complete enough to demonstrate.
-
-### Months 10–12: interview and job-search execution
-
-- Build a role-specific resume that connects each required skill to a concrete project, coursework, or work example. Never exaggerate performance or claim work you did not do.
-- Practice timed coding, probability/statistics questions, systems design for engineering tracks, and market/product questions where relevant. Explain trade-offs aloud.
-- Apply to internships, graduate programs, and entry-level roles for which you meet the stated criteria; track deadlines and locations. Use referrals respectfully and tailor outreach.
-- Review outcomes weekly. If screens repeatedly expose a gap, update the plan toward that gap rather than blindly adding more projects.
-- Keep learning during the search; hiring timelines and outcomes are not under your control.
-
-## Skills checklist: what to master and how to prove it
-
-| Skill | Practical target | Evidence |
+| Project | Best fit | What a strong submission demonstrates |
 |---|---|---|
-| **DSA and problem solving** | Recognize common patterns; reason about correctness, time, and space; implement without relying on hints. | Timed solutions, tests, and a mistake log with spaced re-solves. |
-| **Probability and statistics** | Derive conditional probabilities and expectations; understand estimation, uncertainty, regression, and evaluation pitfalls. | Closed-book derivations and solved problems with assumptions stated. |
-| **Programming** | Be fluent in Python for analysis and tooling; add modern C++ depth for systems roles; write readable, tested code. | Small, finished projects with tests, reproducible setup, and clear documentation. |
-| **Systems** | For systems work, understand Linux, memory, processes/threads, synchronization, networking, and performance measurement. | Profiled code and benchmark reports that explain methodology and limitations. |
-| **Data and research quality** | Clean data carefully; build baselines; prevent leakage; validate chronologically; include costs and uncertainty. | Reproducible analyses with out-of-sample evaluation and failure analysis. |
-| **Markets and risk** | Learn the relevant instruments, order types, market mechanics, transaction costs, inventory, and risk limits. | A tested simulator or written analysis that makes assumptions explicit. |
-| **Engineering practice** | Use Git, tests, debugging, SQL as relevant, code review, and clear operational/documentation habits. | Repository with understandable commits, tests, setup instructions, and issue notes. |
-| **Communication** | Explain reasoning, uncertainty, trade-offs, and mistakes to technical and non-technical audiences. | Project write-ups, mock interviews, and concise research notes. |
+| [C++ limit order book](projects/01-cpp-limit-order-book/README.md) | Quant developer / systems | Correct order handling, deterministic tests, measured performance, and documented limitations |
+| [Realistic backtester](projects/02-realistic-backtester/README.md) | Quant research / trading | Chronological evaluation, explicit costs, no look-ahead, baselines, and failure analysis |
+| [Harden an existing system](projects/03-harden-existing/README.md) | Engineering / infrastructure | Reproducible runs, tests, profiling, architecture notes, and before/after evidence |
 
-## Sustainable weekly routine
+Finish one small, rigorous project before adding features or starting several more. A clean explanation and honest methodology are more valuable than unsupported performance claims.
 
-This guide suggests roughly two to three focused hours on a study day. Treat that as an example, not a requirement; consistency and focused practice matter more than an unsustainable schedule.
+## Repository map
 
-| Work block | Example | Weekly output |
-|---|---|---|
-| Math / reasoning | 45–60 minutes of probability, statistics, or linear algebra; short mental arithmetic practice if useful. | Two timed problem sets and one derivation from memory. |
-| Coding | 60–90 minutes of DSA or track-specific implementation, beginning without AI-written solutions. | A few well-understood problems or a reviewed project increment. |
-| Domain / project | 30–60 minutes of market mechanics, system design, reading, or project documentation. | One small, demonstrable improvement. |
-| Review | One weekly review; schedule re-solves at roughly 3 and 14 days. | Update trackers, identify one gap, and set next week’s goals. |
+```text
+README.md          Introduction and route through the guide
+CAREERS.md         Role families, skill profiles, and example employers
+ROADMAP.md         Suggested sequence, milestones, and weekly routine
+syllabus/          Detailed curricula and video/resource lists
+  README.md       Recommended course order and role-specific subsets
+drills/            Structured practice for C++, DSA, and Python
+projects/          Specifications, tests, reports, and implementation areas
+logs/              Mistake logs, measurements, outreach, and review templates
+assets/            Original diagrams used by the guide
+```
 
-AI tools can help explain concepts, review code, or suggest tests **after** you have attempted the work. Follow any interview, course, or employer rules; do not present generated work as your own learning or authorship.
+See the [repository guide](ROADMAP.md#repository-map) for how the folders fit together.
 
-## Projects in this repository
+## Use, improve, and keep current
 
-| Project | Purpose | Evidence to publish |
-|---|---|---|
-| [C++ Limit Order Book](projects/01-cpp-limit-order-book/README.md) | Practice matching-engine correctness, data structures, and performance engineering. | Unit tests, deterministic replay, benchmark method and p50/p99/p99.9 results, allocation/profile notes, limitations. |
-| [Realistic Trading Backtester](projects/02-realistic-backtester/README.md) | Practice event-driven research without look-ahead and with explicit trading frictions. | Tests, fees and slippage assumptions, chronological validation, metrics, and failure analysis. |
-| [Harden Existing Assets](projects/03-harden-existing/README.md) | Improve existing systems or data pipelines through reproducibility and measurement. | Before/after measurements, architecture notes, reproducible runs, and bottleneck explanations. |
+- Adapt the pace to your background, education, location, and available time.
+- Check the linked course pages and official employer career pages; videos, requirements, and openings can change.
+- Suggestions and corrections are welcome through issues or pull requests. Please include a source for factual changes.
+- This guide is not affiliated with any university or employer. Course names and company names belong to their respective owners.
 
-Optional later projects: options pricing and hedging simulation, ETF-versus-basket spread analysis, market-data pipeline, or execution-cost model.
-
-## Repository guide
-
-| Path | What it contains |
-|---|---|
-| [ROADMAP.md](ROADMAP.md) | Stage gates and a sample weekly schedule |
-| [syllabus/](syllabus/) | Topic-by-topic study plans for C++, DSA, math, Python, backend, and market structure |
-| [drills/](drills/) | Blank-file exercises for C++, DSA, and Python |
-| [projects/](projects/) | Project specifications and places for code, tests, reports, and documentation |
-| [logs/](logs/) | DSA/math mistakes, measurement notes, outreach tracking, and daily/weekly templates |
-| [.github/](.github/) | Contribution template |
-
-## Progress and community
-
-- Update the relevant checklist and weekly review as you complete work; keep planned work distinct from finished work.
-- Use issues or pull requests to suggest corrections, resources, or improvements. Be specific and include evidence where appropriate.
-- If you use this guide, adapt it to your background and local hiring market; do not treat the timeline or company list as a placement guarantee.
-
-## Sources and keeping this guide current
-
-The company list links to official career pages where available; review those pages and the exact job description at application time. Examples of role families reflect common industry hiring patterns, not a live vacancy scrape or an endorsement by any listed company. **Last reviewed: 31 December 2026.** Please open a pull request if an official link changes or role terminology becomes outdated.
-
-## License
-
-The pre-existing repository content is under the [Apache License 2.0](LICENSE). The imported 2027 learning-plan materials retain their original [MIT license](LICENSE-MIT). Refer to the applicable license file for the material you reuse.
+The learning-plan materials retain their [MIT license](LICENSE-MIT). The pre-existing repository material remains under the [Apache License 2.0](LICENSE).

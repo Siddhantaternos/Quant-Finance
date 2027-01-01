@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 480" role="img" aria-labelledby="title description">
+  <title id="title">Quant Finance Learning Roadmap</title>
+  <desc id="description">A dark navy banner with a market price curve and four learning areas: mathematics, programming, systems, and markets.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#08172c"/>
+      <stop offset="1" stop-color="#123b55"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#55d6be"/>
+      <stop offset="1" stop-color="#70a7ff"/>
+    </linearGradient>
+    <pattern id="grid" width="64" height="48" patternUnits="userSpaceOnUse">
+      <path d="M64 0H0V48" fill="none" stroke="#9bb5cf" stroke-opacity=".12" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="480" rx="28" fill="url(#background)"/>
+  <rect x="650" y="0" width="950" height="480" rx="28" fill="url(#grid)"/>
+  <path d="M650 320 C730 285 760 340 830 270 S950 295 1015 205 S1120 245 1185 158 S1290 210 1370 112 S1470 160 1560 70"
+        fill="none" stroke="url(#line)" stroke-width="8" stroke-linecap="round"/>
+  <path d="M650 320 C730 285 760 340 830 270 S950 295 1015 205 S1120 245 1185 158 S1290 210 1370 112 S1470 160 1560 70 L1560 410 L650 410Z"
+        fill="#55d6be" fill-opacity=".08"/>
+  <circle cx="830" cy="270" r="7" fill="#55d6be"/>
+  <circle cx="1015" cy="205" r="7" fill="#55d6be"/>
+  <circle cx="1185" cy="158" r="7" fill="#55d6be"/>
+  <circle cx="1370" cy="112" r="7" fill="#70a7ff"/>
+  <text x="88" y="120" fill="#a5c4d9" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" letter-spacing="4">A SELF-STUDY CURRICULUM</text>
+  <text x="84" y="205" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700">QUANT FINANCE</text>
+  <text x="88" y="258" fill="#d0dfeb" font-family="Arial, Helvetica, sans-serif" font-size="28">From foundations to research, trading &amp; systems</text>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">
+    <rect x="88" y="320" width="128" height="42" rx="21" fill="#163a53" stroke="#55d6be"/>
+    <text x="112" y="347" fill="#c6fff4">MATH</text>
+    <rect x="230" y="320" width="156" height="42" rx="21" fill="#163a53" stroke="#70a7ff"/>
+    <text x="252" y="347" fill="#d4e4ff">CODE</text>
+    <rect x="398" y="320" width="166" height="42" rx="21" fill="#163a53" stroke="#55d6be"/>
+    <text x="420" y="347" fill="#c6fff4">SYSTEMS</text>
+    <rect x="576" y="320" width="144" height="42" rx="21" fill="#163a53" stroke="#70a7ff"/>
+    <text x="598" y="347" fill="#d4e4ff">MARKETS</text>
+  </g>
+  <text x="88" y="422" fill="#9bb5cf" font-family="Arial, Helvetica, sans-serif" font-size="17">Open curriculum • Detailed syllabi • Projects • Career guide</text>
+</svg>
