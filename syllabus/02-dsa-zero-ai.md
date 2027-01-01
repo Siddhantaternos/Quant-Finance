@@ -37,6 +37,8 @@ DSA supports technical interviews and reliable engineering. Learn to choose a da
 
 ## Practice protocol
 
+Use the full [`DSA reasoning workbook`](../drills/dsa/WORKBOOK.md) for a repeatable, from-scratch approach and [`DSA progress tracker`](../drills/dsa/PROGRESS.md) to plan spaced re-solves.
+
 1. Restate the input, output, constraints, and edge cases.
 2. Spend 10-20 minutes forming an approach before looking for hints.
 3. Write a brute-force solution and analyze it.
@@ -80,4 +82,4 @@ Do not move on just because you reached a number. For each pattern, be able to i
 - Have tests for edge cases and a mistake log with successful re-solves.
 - Be able to compare two reasonable approaches and their trade-offs.
 
-Practice files belong under [`../drills/dsa/`](../drills/dsa/).
+Keep your own implementations and reasoning notes under [`../drills/dsa/leetcode/`](../drills/dsa/leetcode/). The practice folder intentionally does not mirror or redistribute problem statements.

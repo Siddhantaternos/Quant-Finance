@@ -37,8 +37,9 @@ This repository is a **structured roadmap**, not a random collection of links. I
 1. **Read this README** for the introduction and overall roadmap.
 2. **Choose your track** based on your target role using [role descriptions and skill profiles](CAREERS.md#1-role-guide).
 3. **Follow the [syllabus directory](syllabus/README.md)** for the recommended subject order and track-specific subsets. Each course page includes topics, resources, practice, and completion evidence.
-4. **Build projects** from the `projects/` folder to turn study into evidence.
-5. **Track your progress** using the logs in `logs/`.
+4. **Practice DSA from scratch** with the [reasoning workbook](drills/dsa/WORKBOOK.md), [personal LeetCode solution folders](drills/dsa/leetcode/README.md), and [spaced-repetition tracker](drills/dsa/PROGRESS.md).
+5. **Build projects** from the `projects/` folder to turn study into evidence.
+6. **Track your progress** using the logs in `logs/`.
 
 > **Important disclaimer:** Quant finance is not one job, and no single learner needs every topic in this repository. Mathematics, programming, and careful reasoning are common foundations; deeper specialisation depends on the role. This guide is educational, not a promise of employment or financial advice. Hiring requirements vary by firm, location, and year.
 
@@ -86,6 +87,8 @@ flowchart LR
 
 For the recommended sequence and track-specific study subsets, open the [syllabus directory](syllabus/README.md).
 
+For a step-by-step problem-solving method and a GitHub-tracked workspace for your own LeetCode implementations, use the [DSA Practice Lab](drills/dsa/README.md).
+
 ### Pick a starting track
 
 | If you are aiming for… | Begin with | Then emphasize |
@@ -129,6 +132,7 @@ ROADMAP.md         Suggested sequence, milestones, and weekly routine
 syllabus/          Detailed curricula and video/resource lists
   README.md       Recommended course order and role-specific subsets
 drills/            Structured practice for C++, DSA, and Python
+  drills/dsa/      Reasoning workbook, progress tracker, and personal solutions
 projects/          Specifications, tests, reports, and implementation areas
 logs/              Mistake logs, measurements, outreach, and review templates
 assets/            Original diagrams used by the guide
