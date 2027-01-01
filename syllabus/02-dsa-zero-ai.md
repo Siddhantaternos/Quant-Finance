@@ -4,6 +4,8 @@ DSA supports technical interviews and reliable engineering. Learn to choose a da
 
 > **If LeetCode feels too advanced:** pause here and complete the [DSA Foundations beginner path](../drills/dsa/FOUNDATIONS.md) first. It starts with decomposition, tracing, conditions, loops, and tiny original exercises before interview-style problems.
 
+For worked practice, see the [LeetCode solutions repository](https://github.com/Siddhantaternos/LeetCode). Its file-based progress is shown in the [main roadmap](../README.md#my-leetcode-progress); use the reasoning and re-solve criteria below to measure mastery, not just file count.
+
 ## What is mandatory?
 
 - **All learners:** logical decomposition, tracing, edge-case thinking, and basic complexity intuition.

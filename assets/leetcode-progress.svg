@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="112" viewBox="0 0 760 112" role="img" aria-labelledby="title description">
+  <title id="title">LeetCode practice progress: 23 of 100 problems</title>
+  <desc id="description">23% of the repository practice goal completed</desc>
+  <rect x="1" y="1" width="758" height="110" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="24" y="34" fill="#1f2328" font-family="Arial, sans-serif" font-size="18" font-weight="700">LeetCode practice progress</text>
+  <text x="736" y="34" fill="#57606a" font-family="Arial, sans-serif" font-size="15" text-anchor="end">23 / 100 problems</text>
+  <rect x="24" y="52" width="700" height="18" rx="9" fill="#eaeef2"/>
+  <rect x="24" y="52" width="161" height="18" rx="9" fill="#2da44e"/>
+  <text x="24" y="94" fill="#57606a" font-family="Arial, sans-serif" font-size="13">Unique numbered Markdown problem files in the linked repository</text>
+  <text x="736" y="94" fill="#1a7f37" font-family="Arial, sans-serif" font-size="13" font-weight="700" text-anchor="end">23%</text>
+</svg>

@@ -1,0 +1,37 @@
+name: Update LeetCode progress
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/update_leetcode_progress.py"
+      - ".github/workflows/update-leetcode-progress.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Fetch solution count and generate progress bar
+        run: python scripts/update_leetcode_progress.py
+      - name: Publish changed progress image
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/leetcode-progress.svg
+          if git diff --cached --quiet; then
+            echo "Progress image is already up to date."
+          else
+            git commit -m "Update LeetCode progress dashboard"
+            git push
+          fi

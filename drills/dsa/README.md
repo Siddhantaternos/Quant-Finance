@@ -4,6 +4,8 @@ This folder is your personal, from-scratch problem-solving workspace. If you are
 
 Use LeetCode or another judge to choose problems, then keep **your own reasoning notes and implementations** here so your learning history lives beside the quant-finance roadmap.
 
+My active solutions are in the separate [LeetCode practice repository](https://github.com/Siddhantaternos/LeetCode). The progress bar on the [main roadmap](../../README.md#my-leetcode-progress) counts its unique numbered Markdown problem files toward 100; it is not an official accepted-submission count.
+
 > This is not a copy or fork of LeetCode's platform or problem library. Do not copy full problem statements, editorials, examples, or other protected content into this repository. Record the problem title/URL, constraints in your own words, your reasoning, and code you wrote yourself; respect each site's terms.
 
 ## A simple loop

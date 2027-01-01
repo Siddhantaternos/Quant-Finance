@@ -140,6 +140,8 @@ For every task, test an ordinary example, the smallest valid input, duplicates, 
 
 ## Then begin LeetCode gently
 
+When you are ready, choose a beginner problem and record your own attempt in the [LeetCode practice repository](https://github.com/Siddhantaternos/LeetCode). Use the [Quant-Finance progress bar](../../README.md#my-leetcode-progress) as a file-count snapshot, not as a substitute for the independent reasoning checks below.
+
 Once you pass the readiness check:
 
 1. Choose **Easy** problems only, from arrays/strings and simple hash maps.

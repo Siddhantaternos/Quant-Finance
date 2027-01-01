@@ -2,6 +2,8 @@
 
 This directory is a place to version **your own implementations** of problems you work on through LeetCode. It is not a LeetCode fork, mirror, or copy of LeetCode content.
 
+My active solutions are maintained in the separate [LeetCode practice repository](https://github.com/Siddhantaternos/LeetCode). The green progress bar in the [Quant-Finance README](../../../README.md#my-leetcode-progress) reflects unique numbered Markdown problem files in that repository; it does not read private account statistics or verify accepted submissions.
+
 ## Save each problem
 
 For a problem you choose:
